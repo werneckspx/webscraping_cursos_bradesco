@@ -1,0 +1,842 @@
+[
+    {
+        "link": "https://www.ev.org.br/cursos/administrando-banco-de-dados",
+        "titulo": "Administrando Banco de Dados",
+        "area": "Análise de Dados",
+        "duracao": "15h",
+        "nivel": "Avançado",
+        "descricao": "Neste curso, você verá uma introdução de como administrar um banco de dados e, desta forma, conseguir realizar um bom gerenciamento das atividades inerentes a essa função.\nAlém disso, você conhecerá os conceitos que fazem parte do dia a dia de um administrador de banco de dados, os modelos de dados, SQL, esquemas, instâncias, tabelas e todo esse fascinante universo que envolve os bancos de dados!\nVocê entenderá as diferenças entre os diversos profissionais que atuam em atividades ligadas à gerência de banco de dados, bem como quais são os tipos mais utilizados e adequados a empresas de qualquer porte.\nOs conhecimentos adquiridos neste curso poderão ajudá-lo(a) a ingressar na carreira de administração de banco de dados.",
+        "conteudo": "Módulo 1 – Administrador de banco de dados\nMódulo 2 – Arquitetura de um Sistema Geral de Banco de Dados (SGBD)\nMódulo 3 – Gerenciamento e manutenção de sistemas de dados\nMódulo 4 – Procedimentos administrativos",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Modelagem de Dados e Implementando Banco de Dados.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/AI900Azure",
+        "titulo": "AI-900 - Fundamentos de IA no Azure",
+        "area": "Inteligência Artificial",
+        "duracao": "16h",
+        "nivel": "Iniciante",
+        "descricao": "A certificação AI-900, ou Microsoft Azure AI Fundamentals, é essencial para os profissionais que querem aplicar a inteligência artificial (IA) no ecossistema do Azure. O objetivo deste curso é apresentar os serviços de IA do Azure que são funcionalidades de IA que podem ser incorporados a aplicativos web ou móveis.\n\nEste curso com 5 módulos foi desenhado para que você tenha acesso às melhores informações para se aprofundar nos conhecimentos e começar a praticar o uso da Inteligência Artificial, podendo até se preparar para certificações oficiais.\nDesenvolvido pelos especialistas da Microsoft, cada módulo é composto por videoaulas, transcrição dos vídeos, apostilas das aulas, artigos e links para saber ainda mais sobre cada tema.",
+        "conteudo": "•Módulo 1 – Visão Geral no Azure\n\n•Módulo 2 – Visão Computacional\n\n•Módulo 3 – Processamento de Linguagem natural\n\n•Módulo 4 – Informação de documentos e mineração de conhecimentos\n\n•Módulo 5 – Visão Geral de IA Generativa – Casos de Uso",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso FluêncIA.\n\n\nIdade mínima\n16\n\n\nAtenção\nAo longo deste curso, algumas aulas são acompanhadas de materiais exclusivos, cuidadosamente elaborados para complementar o conteúdo e apoiar o seu desenvolvimento. Os materiais estão disponíveis para download para que você possa consultá-los a qualquer momento, no seu próprio ritmo e dispositivo.\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/Analise-de-Balan%C3%A7os",
+        "titulo": "Análise de Balanços",
+        "area": "Negócios e Inovação",
+        "duracao": "10h",
+        "nivel": "Avançado",
+        "descricao": "O curso de Análise de Balanços mostra como você deve olhar para o retrato financeiro de uma empresa - o chamado Balanço Patrimonial -, e compreendê-lo. \n\nEsse método é considerado o mais rápido, eficiente e abrangente para produzir informações úteis que podem ajudar na tomada de decisões.\n\nNosso objetivo é apresentar técnicas de análise para ajudá-lo nessa interpretação indispensável para fazer, inclusive, a Necessidade de Capital de Giro, ferramenta essencial na hora de prospectar novos negócios.\n\nNo total, são 10 módulos de conteúdos indicados para todos que desejam se aprofundar um pouco mais no mundo da administração.",
+        "conteudo": "Módulo 1 – Introdução\n\nMódulo 2 – Análise das Operações\n\nMódulo 3 – Capital de Giro\n\nMódulo 4 – EBIT/EBITDA\n\nMódulo 5 – Indicadores de Desempenho\n\nMódulo 6 – Ciclo Operacional e Financeiro\n\nMódulo 7 – Necessidade de Capital de Giro\n\nMódulo 8 – Caixa não é Lucro\n\nMódulo 9 – Demonstração do Fluxo de Caixa\n\nMódulo 10 – Notas Explicativas",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Matemática Financeira com o uso da HP12C e Contabilidade Empresarial.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/analise-de-dados-no-power-bi",
+        "titulo": "Análise de Dados no Power BI",
+        "area": "Análise de Dados",
+        "duracao": "04h",
+        "nivel": "Avançado",
+        "descricao": "Este é o quinto - e último - curso da trilha que está disponível na Escola Virtual sobre o Power BI que, em resumo, é uma coleção de serviços de software, aplicativos e conectores que funcionam juntos para tornar fontes de dados não relacionadas em informações coerentes, visualmente imersivas e interativas.\nA análise de dados pode transformar dados brutos em uma ampla coleção de informações e, com essas informações, você pode criar modelos de dados, traçar planos e fazer previsões que podem ajudar a tomar melhores decisões empresariais e a criar resultados significativos!\nNeste curso, você vai aprender a:\n\nusar mais recursos, como P e R (que permite aos usuários obter respostas diretas para as perguntas que eles fazem usando as próprias palavras), para aperfeiçoar os insights analíticos dos dados\nencontrar fatores importantes com o visual Principais Influenciadores, para entender os fatores que afetam uma métrica específica\nusar o visual de Árvore Hierárquica, para que os usuários possam ver seus dados em várias dimensões, realizando uma análise de causa-raiz.\n\nAlém disso, verá também como classificar os dados e apresentar relatórios de maneira coesa.",
+        "conteudo": "Módulo 1 – Executar análise no Power BI\nMódulo 2 – Trabalhar com visuais de IA no Power BI",
+        "detalhes": "Pré-requisitos\n- Recomendamos a realização prévia dos cursos Introdução à Análise de Dados – Microsoft Power BI,\n  Preparando Dados para Análise – Microsoft Power BI, Modelando Dados no Power BI e Visualizando\n  Dados no Power BI.\n- Ter conhecimento em Banco de Dados.\n- Ter uma conta na Microsoft.\n\n\nIdade mínima\n16\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\nPara que sua experiência seja satisfatória, recomendamos que você faça este curso em seu desktop, pois há alguns laboratórios que precisam ser realizados.\nDesta forma, consideramos que este curso funciona melhor em computadores e/ou notebooks do que em dispositivos móveis.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/atendimento-ao-publico",
+        "titulo": "Atendimento ao Público",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "10h",
+        "nivel": "Iniciante",
+        "descricao": "O objetivo deste curso é apresentar noções de atendimento, suas diferentes formas e técnicas, e, principalmente, o que é preciso fazer para que uma pessoa se sinta bem atendida. \nPara isso, você é convidado(a) a refletir sobre a essência dessa atividade tão presente em nossa rotina e tão importante para muitas áreas de negócio, independentemente da forma de contato: pessoalmente, por telefone ou Internet.\nDividido em quatro módulos, nosso curso apresenta conteúdos que mostram, entre outras abordagens, o quanto ouvir atentamente faz toda a diferença na hora de atender, assim como a importância de realizarmos essa atividade mostrando – e sentindo – toda a importância que ela tem.\nE as dicas não param por aí. Apresentamos técnicas para lidar com a percepção do público, clientes problemáticos e eventuais situações complicadas que podem ocorrer durante um atendimento.\nAo longo dos estudos, você deverá responder a perguntas de acompanhamento e realizar atividades de fixação. Tudo para ajudá-lo(a) na importante missão de compreender a arte de atender bem!",
+        "conteudo": "Módulo 1 – As ferramentas\nMódulo 2 – O público e os problemas\nMódulo 3 – Como sou e como posso me comportar\nMódulo 4 – O atendimento e a sua importância",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/boas-praticas-na-producao-de-videoaulas",
+        "titulo": "Boas Práticas na Produção de Videoaulas",
+        "area": "Educação e Tecnologia",
+        "duracao": "05h",
+        "nivel": "Iniciante",
+        "descricao": "Este curso tem como objetivo ser uma espécie de guia para você, professor(a), conhecer técnicas e ferramentas para iniciar a produção de videoaulas.\nVocê passará pelas fases de planejamento e construção dos vídeos, conhecendo quais são os formatos mais indicados, os tipos de roteiro, as variáveis que devem ser consideradas, a necessidade de organizar o que será exibido, a definição do tema, quais são os aspectos relevantes na hora da edição e muito mais!\nAo final deste percurso, você terá uma base mais consistente para iniciar a produção desse formato de aula para os seus alunos, que é um recurso cada vez mais utilizado e que veio para ficar!",
+        "conteudo": "Fase 1 – Planeje-se\nFase 2 – Mão na Massa",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/Como-Conseguir-um-Novo-Emprego",
+        "titulo": "Como Conseguir um Novo Emprego",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "O mercado de trabalho está cada vez mais competitivo, é recomendável que todos os candidatos a um novo emprego estejam aptos a entrar nesta concorrência bem preparados.\nO curso aborda o passo a passo para que você se prepare e se destaque na busca de um novo emprego.\nVocê aprenderá a elaborar um currículo atrativo, localizar de forma eficaz as melhores vagas de emprego, como se preparar para uma entrevista de trabalho e criar um perfil no LinkedIn.",
+        "conteudo": "•Módulo 1 - Boas Vindas\n•Módulo 2 - A Busca \n•Módulo 3 - O Currículo\n•Módulo 4 - A Entrevista\n•Módulo 5 - O LinkedIn",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\nIdade mínima\n16 \n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/comunicacao-empresarial",
+        "titulo": "Comunicação Empresarial",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "12h",
+        "nivel": "Iniciante",
+        "descricao": "O processo de comunicação nas organizações é importante para a imagem dela perante funcionários, fornecedores, clientes, órgãos governamentais e a sociedade como um todo.\nTodo profissional, em algum momento, será solicitado a se expressar e terá de \"vender\" suas ideias, seja redigindo um texto ou elaborando uma apresentação, pessoalmente ou à distância. É preciso estar preparado.\nDentro deste contexto, este curso tem como objetivo mostrar a você a importância de desenvolver a capacidade de se comunicar bem, tanto na forma escrita quanto na forma oral, como fator de diferenciação no mercado de trabalho.",
+        "conteudo": "Capítulo 1 – Comunicação nas organizações\nCapítulo 2 – Documentos empresariais\nCapítulo 3 – Interpretando dados",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/comunicacao-escrita",
+        "titulo": "Comunicação Escrita",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "40h",
+        "nivel": "Iniciante",
+        "descricao": "Verdade seja dita: o uso correto da língua portuguesa pode fazer toda a diferença em sua vida pessoal e profissional, sendo até decisivo em alguns momentos. Por outro lado, nunca é demais lembrar que até quem domina bem o assunto pode ficar inseguro na hora de redigir um texto.\nIndependentemente de qual for o seu caso, realizar este curso de Comunicação Escrita poderá ajudá-lo(a) a compreender pontos gramaticais essenciais para escrever corretamente, entre eles, pontuação, crase e ortografia.\nSobre a arte de escrever bem, o curso ainda oferece informações básicas para você redigir um texto com objetividade, clareza e concisão. Também mostramos como começar um texto, a importância de conhecer o leitor e satisfazer suas expectativas, e como desenvolver ideias e concluí-las.\nPara completar, o conteúdo também aborda exemplos práticos e exercícios para ajudá-lo(a) a fixar os ensinamentos.\nVale saber: nosso curso está atualizado em relação ao Novo Acordo Ortográfico!",
+        "conteudo": "Módulo 1 – Introdução\nMódulo 2 – Objetivo e Processo de Comunicação\nMódulo 3 – Objetivo do Curso\nMódulo 4 – Análise Morfológica\nMódulo 5 – Análise Sintática\nMódulo 6 – Pontuação\nMódulo 7 – Acentuação\nMódulo 8 – Ortografia\nMódulo 9 – Dúvidas Comuns\nMódulo 10 – Estilos e Qualidade do Texto\nMódulo 11 – Acordo Ortográfico de 1990 – O Novo Acordo Ortográfico\nMódulo 12 – Conclusão",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/conceitos-de-aprendizagem-criativa",
+        "titulo": "Conceitos de Aprendizagem Criativa",
+        "area": "Educação e Tecnologia",
+        "duracao": "06h",
+        "nivel": "Iniciante",
+        "descricao": "A Aprendizagem Criativa é uma abordagem pedagógica que busca desenvolver conexões pessoais na qual o professor cria um ambiente propício ao estímulo da criatividade, da imaginação e da colaboração, buscando, assim, despertar os interesses dos estudantes.\nEsse curso tem como objetivo apresentar os conceitos básicos relacionados a essa abordagem pedagógica, além de mostrar as formas como ela pode ser utilizada na promoção de processos mais criativos de ensino e aprendizados mais relevantes para os alunos.\nO curso começa explorando as Metodologias Ativas e o Ensino Mão na Massa, que estão intimamente ligados à Aprendizagem Criativa.\nAlém de abordar conceitualmente esses tópicos, vamos entender como eles podem ser desenvolvidos nas atividades escolares.",
+        "conteudo": "Módulo 1 – Introdução às Metodologias Ativas\nMódulo 2 – Ensino Mão na Massa\nMódulo 3 – Espiral e os 4 Ps da Aprendizagem Criativa\nMódulo 4 – Os micromundos da Aprendizagem Criativa",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/Construindo-minha-Protecao-Financeira",
+        "titulo": "Construindo minha Proteção Financeira",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "02h",
+        "nivel": "Iniciante",
+        "descricao": "A Escola Virtual da Fundação Bradesco e a Bradesco Seguros querem apoiar você em sua trajetória financeira, de forma a orientá-lo e conscientizá-lo sobre fatores importantes neste processo de reeducação com o dinheiro e controle de suas despesas.\nVocê aprenderá a administrar as suas finanças por meio do planejamento e organização, realizando o mapeamento de gastos, ganhos e compromissos financeiros com a intenção de atingir um objetivo.\nA nossa proposta é provocar reflexões relevantes que façam você questionar o seu estilo de vida atual e o que pode ser diferente em seu futuro.\nTornar-se consciente sobre alguns de seus costumes e hábitos é um caminho que promoverá uma profunda reflexão, possibilitando mudanças, de forma que você entenda que administrar as suas finanças não é só uma necessidade, mas uma escolha para um futuro melhor.\nÉ a partir da construção de novos hábitos que convidamos você para uma jornada de aprendizagem que transformará a sua visão de planejamento futuro e financeiro.",
+        "conteudo": "Introdução\nMódulo 1 – Como administrar minhas finanças?\nMódulo 2 – Abundância Financeira e Segura",
+        "detalhes": "Idade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/Contabilidade-Empresarial",
+        "titulo": "Contabilidade Empresarial",
+        "area": "Negócios e Inovação",
+        "duracao": "10h",
+        "nivel": "Avançado",
+        "descricao": "Com o objetivo de apresentar noções básicas da Contabilidade Empresarial, este curso revela-se útil para diversos profissionais, como analistas, investidores, administradores e todos que desejam entender como é feita a contabilidade e porque ela é tão importante para a gestão de uma empresa, independentemente do seu tamanho.\n\nPara começar, o curso apresenta os princípios contábeis, e a própria definição do que é a contabilidade. Você passará pelas principais alterações das leis e pelos conceitos que compõem as demonstrações contábeis, sua apresentação e respectivas classificações. \n\nAlém da teoria, você também aprenderá por meio de exemplos e exercícios que o ajudarão a fixar os ensinamentos que estão divididos em seis módulos.\n\nA contabilidade o ajudará em suas avaliações e tomadas de decisões econômicas.",
+        "conteudo": "Módulo 1 – Introdução\n\nMódulo 2 – Balanço Patrimonial\n\nMódulo 3 – Demonstração do Resultado do Exercício\n\nMódulo 4 – EBIT e EBITDA\n\nMódulo 5 – Outros Relatórios\n\nMódulo 6 – Encerramento",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Matemática Financeira com o uso da HP12C e Análise de Balanços.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/controle-de-impulso-e-manejo-de-raiva-vergonha-e-inveja",
+        "titulo": "Controle de Impulso e Manejo de Raiva, Vergonha e Inveja",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Você já parou para pensar o que se passa em nossa cabeça quando estamos com raiva?\nTudo acontece muito rápido, mas o sentimento da raiva está acompanhado de diversas avaliações: de quem é a culpa, qual a intenção da pessoa responsável pelo sentimento, qual a intensidade do dano provocado e, até mesmo, se vale a pena reagir com raiva.\nMas é possível controlar a raiva?\nA resposta é sim! E o melhor: quando controlada, ela pode produzir a energia necessária para esclarecer os incômodos e buscar soluções apropriadas.\nQuando a raiva funciona dessa forma, dizemos que se trata da raiva saudável ou raiva assertiva. Nesse caso, a raiva busca atacar suas próprias causas. Em vez de responder com violência e impulsividade (o que só piora a situação), ela se volta para os eventos que a originaram.\nOutras duas emoções que trataremos neste curso são a vergonha e a inveja.\nNinguém gosta de sentir vergonha, não é mesmo? E a inveja é tão complicada para nós que, muitas vezes, nem admitimos sentir inveja de alguém.\nÉ muito importante conhecer essas emoções e aprender a lidar com elas. Isso pode ajudar, diante de uma situação que nos faz mal e nos deixa incomodados, a recuperar a calma – essa, sim, uma emoção geralmente tida como positiva, mas que nem sempre é tão valorizada como deveria.\nNeste curso, vamos aprender estratégias bem efetivas para lidar com esses sentimentos!",
+        "conteudo": "Aula 1 – Raiva e seus estados\nAula 2 – Vergonha e inveja\nAula 3 – Manejo da raiva\nAula 4 – Controle de impulso",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nEste curso foi produzido pelo Programa Semente e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/criando-um-projeto-com-interface-grafica-utilizando-a-linguagem-python",
+        "titulo": "Criando um Projeto com Interface Gráfica Utilizando a Linguagem Python",
+        "area": "Programação",
+        "duracao": "10h",
+        "nivel": "Avançado",
+        "descricao": "As aplicações, sejam em formato mobile ou desktop, têm grande importância em nosso cotidiano.\nPor exemplo, quando acessamos uma rede social, um jogo no celular, um aplicativo da área de trabalho do computador ou, até mesmo, um site, estamos interagindo com o que chamamos de aplicativos ou widgets.\nHoje, os aplicativos são escritos em diferentes linguagens de programação (Java, Python, C++, C#, etc.), inclusive, às vezes, em mais de uma linguagem! Tudo isso para proporcionar uma experiência cada vez melhor aos usuários, principalmente, no que se refere ao aspecto visual.\nCom a evolução tecnológica, a possibilidade de criação dessas ferramentas gráficas tornou-se cada vez mais interativa e de fácil acesso.\nNeste curso, você aprenderá um pouco mais sobre classes e métodos, encapsulamento de códigos, criação de bibliotecas, desenvolvimento de aplicações e sobre a biblioteca chamada Kivy, que mostra que é possível ingressar nesse mundo de aplicações utilizando apenas uma linguagem.",
+        "conteudo": "Módulo 1 – O Mundo das Aplicações\nMódulo 2 – Orientação a objetos e sua importância na construção das aplicações\nMódulo 3 – Kivy",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Introdução à Programação Orientada a Objetos (POO), Linguagem de Programação Python - Básico  e Desenvolvimento Orientado a Objetos Utilizando a Linguagem Python.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/crie-um-site-simples-usando-html-css-e-javascript",
+        "titulo": "Crie um site simples usando HTML, CSS e JavaScript",
+        "area": "Programação",
+        "duracao": "02h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, você terá as informações fundamentais para trabalhar com o desenvolvimento para a Web, aprendendo a usar HTML, CSS e JavaScript para criar sites ou aplicativos da Web, que parecem e funcionam como aplicativos nativos, mas que são executados em seu navegador de Internet.\nVocê conhecerá os componentes básicos de um website e as ferramentas que poderá usar para iniciar o desenvolvimento Web para trabalhar digitalmente, de forma eficaz e segura.\nSe você estiver interessado em iniciar o desenvolvimento Web pode se deparar com uma variedade de opções disponíveis no mercado. Então, os conhecimentos obtidos neste curso serão muito importantes para que você possa ter um contexto para tomar decisões sobre como escolher estruturas JavaScript para construir seu site!",
+        "conteudo": "Instalação do Visual Studio Code\nO que há em uma página da Web\nMódulo 1 – Configurar a estrutura do seu aplicativo Web\nMódulo 2 – Adicionar um HTML Básico ao seu aplicativo Web\nMódulo 3 – Aplicar estilos ao HTML com o CSS\nMódulo 4 – Adicionar interatividade com o JavaScript",
+        "detalhes": "Pré-requisitos\nFamiliaridade com, pelo menos, uma linguagem de programação e uma linguagem de marcação (como HTML).\nInstalação do Visual Studio Code, que é um editor de código de plataforma cruzada (que você pode baixar dentro do próprio curso).\n\n\n\nIdade mínima\n16\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/cultura-digital",
+        "titulo": "Cultura Digital",
+        "area": "Tecnologia da Informação",
+        "duracao": "06h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, você aprenderá sobre os conceitos básicos e fundamentais de Redes Sociais e sobre o Pacote Office, da Microsoft.\nNo primeiro módulo, você vai ver que as Redes Sociais são estruturas compostas por pessoas ou organizações, que partilham valores e objetivos em comum. Você sabia que, assim como as marcas, pessoas também podem sofrer consequências graves, dependendo do que publicam nas redes sociais?\nJá no segundo módulo, você vai ver que a tecnologia está cada vez mais presente em nosso dia a dia e, por isso, para ajudar a desvendar este mundo, exploraremos as principais ferramentas do Pacote Microsoft Office, um dos recursos mais utilizados pelas empresas brasileiras.\nToda a jornada de aprendizado deste conteúdo passa por cinco etapas:\n• Start – Comece a pensar sobre o tema do módulo\n• Bússola – Descubra o que é preciso saber para cumprir a missão\n• Desafio – Reveja os conceitos apresentados no módulo\n• Missão – Coloque em prática o que você aprendeu\n• Quiz – Teste seus conhecimentos sobre o que você aprendeu",
+        "conteudo": "Módulo 1 – Redes Sociais\nMódulo 2 – Office",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nEste curso é resultado de uma parceria entre a Escola Virtual da Fundação Bradesco e o Instituto Crescer.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/desenvolvendo-aplicacoes-mobile-com-android-studio",
+        "titulo": "Desenvolvendo Aplicações Mobile com Android Studio",
+        "area": "Programação",
+        "duracao": "15h",
+        "nivel": "Intermediário",
+        "descricao": "Neste curso, você entenderá um pouco mais a respeito das aplicações mobile e das plataformas disponíveis atualmente para desenvolvimento.\nVocê aprenderá, também, sobre o conceito de desenvolvimento mobile de modo mais aprofundado, bem como o mercado do segmento e o Android Studio, que será apresentado e utilizado na prática, para melhor compreensão.\nAlém disso, você identificará as ferramentas do Android Studio, como ocorre a criação de um projeto no ambiente, quais são os principais layouts para as aplicações Android e o que são as requisições HTTP, incluindo o carregamento de arquivos externos e a publicação do aplicativo criado.\nTudo isso incluindo as boas práticas de programação, para uma melhor experiência do usuário!",
+        "conteudo": "Módulo 1 – Aplicativos mobile e plataformas de desenvolvimento\nMódulo 2 – Criando uma aplicação mobile e activity\nMódulo 3 – Requisições HTTP",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/Desenvolvendo-um-Projeto-Completo-Python-com-Estruturas-de-Dados",
+        "titulo": "Desenvolvendo um Projeto Completo Python com Estruturas de Dados",
+        "area": "Programação",
+        "duracao": "10h",
+        "nivel": "Avançado",
+        "descricao": "Conhecer as principais bibliotecas de código aberto e os principais Banco de Dados tornou-se um requisito fundamental para analista de Dados e desenvolvedores.\nNeste curso, você vai aprender sobre a linguagem de consulta SQL, a importância do modelo Entidade Relacionamento na estrutura de um banco de dados. Fará a importação de um database para o SQLiteStudio via interface gráfica, e vai criar e manipular tabelas por meio de consultas.\nTudo isto por meio de exercícios descomplicados e eficientes.",
+        "conteudo": "Módulo 1 – Ambientes de Desenvolvimento\nMódulo 2 – Estrutura de Dados\nMódulo 3 – SQL\nMódulo 4 – Python e SQLite",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Introdução à Programação Orientada a Objetos (POO), Linguagem de Programação Python – Básico,  Desenvolvimento Orientado a Objetos Utilizando a Linguagem Python e Criando um Projeto com Interface Gráfica Utilizando a Linguagem Python.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/desenvolvimento-orientado-a-objetos-utilizando-a-linguagem-python",
+        "titulo": "Desenvolvimento Orientado a Objetos Utilizando a Linguagem Python",
+        "area": "Programação",
+        "duracao": "10h",
+        "nivel": "Intermediário",
+        "descricao": "A linguagem de programação Python vem crescendo muito nos últimos anos devido à sua simplicidade e, principalmente, à sua grande compatibilidade, pois funciona bem na maioria dos sistemas operacionais.\nO principal paradigma da linguagem Python é a orientação a objetos, o que facilita muito a compreensão de alguns conceitos, torna a programação mais simples de ser entendida, facilita o trabalho em equipe, além de proporcionar um melhor controle e maior estabilidade na produção de grandes projetos.\nProjetos desenvolvidos utilizando a orientação a objetos, além de mais estáveis, são de fácil manutenção e sua reutilização é mais simples.\nNeste curso, vamos apresentar conceitos mais avançados de programação, incluindo uma introdução ao desenvolvimento de projetos profissionais utilizando a linguagem Python com o conceito de orientação a objetos, por meio da IDE PyCharm.",
+        "conteudo": "Apresentação\nMódulo 1 – Instalação do Ambiente de Desenvolvimento\nMódulo 2 – Introdução à Orientação a Objetos\nMódulo 3 – Encapsulamento de Dados\nMódulo 4 – Strings",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Introdução à Programação Orientada a Objetos (POO) e Linguagem de Programação Python - Básico.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/desenvolvimento-profissional",
+        "titulo": "Desenvolvimento Profissional",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "08h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, você verá a importância do desenvolvimento de sua carreira profissional, por meio do investimento em autoconhecimento.\nSabemos que as escolhas profissionais não são tarefas fáceis e, por este motivo, você precisa estar preparado(a) para os desafios do mercado de trabalho!\nNo decorrer do curso serão abordados temas importantes, como:\n\nBusca por sua aptidão\nFormações técnicas para ingressar (e permanecer) no mercado de trabalho\nIdentificação do seu perfil pessoal e profissional, para tomada de decisões\nBusca por conhecimentos específicos e generalistas, para que você possa transitar melhor entre áreas e departamentos da empresa\nNetworking (para melhorar e fortalecer seus contatos profissionais)\n\nTodo o aprendizado está amparado nas principais práticas do mercado, com foco em Administração, Gestão, Coaching, Inovação, Planejamento Estratégico e Acadêmico, para você se destacar em sua carreira profissional!",
+        "conteudo": "Módulo 1 – Plano de carreira\nMódulo 2 – Soft Skills e Hard Skills\nMódulo 3 – Conexões/Networking\nMódulo 4 – Aprendizado Contínuo",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/design-thinking-para-educadores",
+        "titulo": "Design Thinking para Educadores",
+        "area": "Educação e Tecnologia",
+        "duracao": "20h",
+        "nivel": "Iniciante",
+        "descricao": "O objetivo deste curso é apresentar aos educadores a abordagem do design thinking, considerando seu contexto e relevância e as possibilidades de uso na educação.\nO conteúdo está organizado em quatro módulos, contendo vídeos, ilustrações, infográficos e exemplos práticos.\nInicialmente, o conteúdo traz uma abordagem sobre a importância da educação como um direito; o conceito e a origem do termo design thinking e as competências gerais da Base Nacional Comum Curricular (BNCC) que podem ser desenvolvidas com o uso da abordagem do design thinking na educação.\nNa fase da Descoberta e Interpretação são abordadas a importância da definição de um desafio para o processo de design thinking, o uso do Mapa da Empatia e de recursos visuais gráficos para destacar as informações relevantes que apareceram no decorrer do trabalho.\nDurante a fase de Ideação e Experimentação o foco está na importância da colaboração, cocriação e do feedback no processo de design thinking. Também é o momento de estudar as possibilidades de protótipos, o que torna esta fase bem lúdica!\nNo módulo final, são apresentadas algumas experiências educacionais com o uso do design thinking pelo Brasil e, também, um passo a passo bem resumido para quem deseja realizar um processo de design thinking em sala de aula.",
+        "conteudo": "Módulo 1 – Contexto e relevância\nMódulo 2 – Descoberta e interpretação\nMódulo 3 – Ideação e experimentação\nMódulo 4 – Experiências e passo a passo",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nAtenção\nEste curso foi desenvolvido em parceria com o Educadigital, que é uma organização da sociedade civil, referência mundial no desenvolvimento de ações e projetos de educação aberta na cultura digital.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/edicao-de-fotos-e-videos-com-windows-10",
+        "titulo": "Edição de Fotos e Vídeos com Windows 10",
+        "area": "Tecnologia da Informação",
+        "duracao": "05h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, você conhecerá o aplicativo Windows Fotos, terá um panorama dos recursos disponibilizados e aprenderá os principais conceitos sobre esse aplicativo, que permite a edição de arquivos de imagens e criação de vídeos.\nVocê vai descobrir como essa ferramenta pode auxiliar na criação de vídeos promocionais, informativos e vídeos utilizando fotografias.\nAbordaremos, também, a aplicação de efeitos e áudios, fundos musicais e gravação de imagens.\nAlém disso, apresentaremos os recursos disponibilizados pela ferramenta Story Remix, suas animações e efeitos 3D.\nTodos esses conteúdos são abordados de forma bem didática e você vai perceber que a edição de fotos e vídeos pode ser realizada por todos, de uma maneira bem descomplicada!",
+        "conteudo": "Aula 1 – Introdução ao Windows Fotos\nAula 2 – Conhecendo o Story Remix\nAula 3 – Criando Filmes Foto-Vídeo\nAula 4 – Criando um Vídeo Promocional\nAula 5 – Criando um Vídeo Informativo\nAula 6 – Outros Recursos Disponíveis",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/educacao-financeira",
+        "titulo": "Educação Financeira",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Como você lida com seu dinheiro? Você sabe quanto gasta por mês? Você consegue guardar dinheiro? Você gasta com coisas que não precisa? Quem termina primeiro, o mês ou o seu salário?\nCom certeza você já ouviu muitas dessas perguntas, não é mesmo?\nVivemos em uma sociedade consumista, em que há uma grande oferta de produtos e serviços, facilidade de crédito e um apelo muito grande da mídia para o consumo. Por outro lado, nossos ganhos não são infinitos e precisamos saber como ganhar, como gastar e como guardar dinheiro.\nA educação financeira possibilita exatamente isso, que você faça um planejamento financeiro, que aprenda a gerenciar sua economia pessoal e seus hábitos de consumo.\nNeste curso, você conhecerá qual é o seu perfil financeiro, aprenderá a fazer uma análise e a elaborar um controle financeiro de qualidade e conhecerá os conceitos básicos e fundamentais sobre investimentos e sustentabilidade.\nToda a jornada de aprendizado deste conteúdo passa por cinco etapas:\n• Start – Comece a pensar sobre o tema do módulo\n• Bússola – Descubra o que é preciso saber para cumprir a missão\n• Desafio – Reveja os conceitos apresentados no módulo\n• Missão – Coloque em prática o que você aprendeu\n• Quiz – Teste seus conhecimentos sobre o que você aprendeu",
+        "conteudo": "Módulo 1 – Perfil Financeiro\nMódulo 2 – Análise e Controle Financeiro\nMódulo 3 – Investimentos\nMódulo 4 – Sustentabilidade",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nEste curso é resultado de uma parceria entre a Escola Virtual da Fundação Bradesco e o Instituto Crescer.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/educacao-inclusiva",
+        "titulo": "EDUCAÇÃO INCLUSIVA",
+        "area": "Educação e Tecnologia",
+        "duracao": "20h",
+        "nivel": "Iniciante",
+        "descricao": "Você sabia que mais de 14 milhões de brasileiros vivem com algum tipo de deficiência? Esse número revela uma realidade que não pode ser ignorada: a diversidade está presente em nossas salas de aula, nas comunidades e em toda a sociedade.\nEste curso foi pensado para quem deseja compreender profundamente os fundamentos da educação inclusiva e como ela se articula com a educação especial, promovendo práticas pedagógicas mais justas, acessíveis e transformadoras.\nAo longo da jornada, você vai:\n• Explorar os conceitos e princípios que sustentam a educação inclusiva.\n• Entender a relação entre educação inclusiva e educação especial, reconhecendo suas especificidades e complementaridades.\n• Conhecer os marcos legais e o percurso legislativo brasileiro, que moldam as políticas públicas voltadas à inclusão.\n• Refletir sobre os paradigmas educacionais e como eles influenciam sua prática docente.\n• Aprender estratégias, recursos e formas de avaliação que favorecem o planejamento inclusivo.\nMais do que um curso, esta é uma oportunidade de repensar sua atuação como educador(a), ampliando seu olhar e fortalecendo seu compromisso com uma educação que acolhe, respeita e valoriza todas as pessoas.\nOrganize sua rotina, mergulhe nos conteúdos e participe ativamente.",
+        "conteudo": "Módulo 1 – Conceitos e reflexões sobre educação inclusiva\nMódulo 2 – Aprendizagem para todos os estudantes        \nMódulo 3 – Ressignificando a prática na educação inclusiva\nMódulo 4 – Desenvolvimento dos estudantes: Transtorno do Espectro Autista e deficiência intelectual",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/empreendedorismo-e-inovacao",
+        "titulo": "Empreendedorismo e Inovação",
+        "area": "Negócios e Inovação",
+        "duracao": "12h",
+        "nivel": "Iniciante",
+        "descricao": "Se pensarmos no empreendedorismo como a capacidade de criar soluções inovadoras e colocá-las em prática, veremos que ele sempre esteve presente na trajetória humana.\nContudo, para alguns especialistas no assunto, o Século XXI vem sendo considerado como a “Era do Empreendedor”, que em muito difere dos momentos anteriores, denominados a “Era do Agricultor” e a “Era do Empregado”.\nNeste curso são apresentados conceitos importantes sobre a postura empreendedora, os processos de inovação e identificação de oportunidades, além das principais características de um Plano de Negócios.",
+        "conteudo": "Capítulo 1 – Empreendedorismo, Inovação e Cultura Organizacional\n\t\nTópico 1: Empreendedorismo – Conceitos e Características\n\t\t\nEmpreendedorismo\nPostura empreendedora\nModalidades de empreendedorismo\nEmpreendedorismo corporativo\n\n\nTópico 2: Cultura Organizacional, Inovação e Empreendedorismo                \n\t\t\nInovação\nExemplos de inovação e empreendedorismo\nInovação de tecnologias e processos\n\n\n\n\nCapítulo 2 – Plano de Negócios \n\t\nTópico 1: Elaborando Plano de Negócios\n\t\t\nPlano de Negócios\nModalidades de empreendedorismo\nModelo do plano de negócios \n\n\nTópico 2: Mapa de Modelo de Negócios (Canvas)\n\t\t\nMapa de modelo de negócios Canvas",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/estrategia-de-negocios",
+        "titulo": "Estratégia de Negócios",
+        "area": "Negócios e Inovação",
+        "duracao": "20h",
+        "nivel": "Iniciante",
+        "descricao": "Embora não tenha a intenção de esgotar o assunto, nosso curso apresenta pontos essenciais para ajudá-lo(a) a compreender a importância da estratégia para o mundo dos negócios. \nNa primeira parte do conteúdo, você descobrirá como surgiram as primeiras teorias modernas de administração – isso ainda no século 19 –, e conhecerá grandes teóricos, como Taylor, Fayol, Ford e Drucker. \nVocê saberá, ainda, que a estratégia sempre esteve relacionada à ciência militar, e que a ideia de usar esse pensamento para os negócios surgiu apenas na década de 1930. \nHoje, a estratégia é considerada uma ferramenta essencial para uma gestão administrativa eficiente. Para entendê-la melhor, você também conhecerá os pensamentos de Hamel, Prahalad, Mintzberg, Hunger e Porter e passará por assuntos, como os cinco Ps da estratégia, as principais escolas, a evolução do pensamento estratégico e a estratégia do Oceano Azul.\nEssa fundamentação teórica, além dos exercícios propostos, busca fornecer subsídios para que você compreenda o que é a administração e a importância da estratégia para criar vantagens competitivas para seu produto ou serviço.",
+        "conteudo": "Módulo 1 – Administração – Breve Histórico\nMódulo 2 – Estratégia: Conceitos e Definições\nMódulo 3 – Vantagem Competitiva\nMódulo 4 – Estratégia do Oceano Azul",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/excel-na-pratica",
+        "titulo": "Excel na Prática",
+        "area": "Produtividade",
+        "duracao": "16h",
+        "nivel": "Iniciante",
+        "descricao": "Este curso é perfeito para quem deseja elevar suas habilidades na criação de planilhas eficientes, realizar análises de dados complexas e automatizar tarefas no Excel, tornando suas atividades diárias mais produtivas e organizadas.\n\nIndicado tanto para iniciantes quanto para aqueles que já possuem algum conhecimento da ferramenta, este curso é uma excelente oportunidade para enriquecer seu currículo e aplicar o Excel em diversas áreas da sua vida, incluindo a organização financeira pessoal.\n\nMatricule-se agora e invista no seu aprendizado! Aplique seus conhecimentos em situações reais, otimize processos e tome decisões mais estratégicas, seja na sua carreira, no seu negócio ou em atividades pessoais. Transforme seu potencial com o poder do Excel!\n\nDetalhes\n\nCurso livre de 16 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado em Módulos\n\nOrientações sobre funções visualizando telas do Excel\nVídeos demonstrativos para fácil entendimento\nAtividades práticas\n\nAvaliação e Certificação\n\nConclusão depende de 100% das atividades realizadas\nAvaliação final com mínimo de 70% de aproveitamento\nCertificado gratuito após aprovação",
+        "conteudo": "Tema 1 – Elaborando e formatando uma planilha no Excel\nNeste módulo introdutório, você mergulhará nos conceitos essenciais do Microsoft Excel e explorará sua interface de maneira prática e dinâmica. Aprenda a inserir e organizar dados de forma eficiente, aplicar formatações básicas como cores, bordas e alinhamento, além de mesclar células para uma apresentação mais profissional. Domine o recurso de autopreenchimento e a ordenação de informações para otimizar seu tempo.\nAo final desse módulo, você estará apto a criar uma planilha funcional de orçamento doméstico, personalizando-a conforme suas necessidades e salvando seu trabalho com segurança. \n\nTema 2 – Inserindo funções na planilha\nNeste módulo, você se aprofundará no uso de funções e fórmulas essenciais do Excel. Aprenda a utilizar operadores, entender a sintaxe e aplicar na prática funções como SOMA, MÉDIA, MÍNIMO e MÁXIMO. Além disso, você descobrirá como aplicar formatação condicional para destacar informações importantes, inserir e formatar comentários, e organizar suas planilhas de maneira eficiente, incluindo renomear, mover e copiar.\nExplore também o poder dos filtros e da classificação de dados para uma análise mais precisa. Com base na continuação do orçamento doméstico, você criará uma versão trimestral da planilha, aprimorando suas habilidades e tornando seu trabalho ainda mais profissional.\n\nTema 3 – Criando gráficos \nNo módulo final do nosso curso, você aprenderá a criar representações visuais impactantes dos seus dados utilizando gráficos no Excel. Descubra como escolher e aplicar os tipos de gráficos mais comuns, como colunas e pizzas, para transmitir suas informações de maneira clara e eficaz.\nAlém disso, você dominará as funções de imprimir documentos, compartilhar pastas de trabalho e revisar ortografia e gramática, garantindo que suas planilhas estejam impecáveis. Ao concluir este módulo, você terá uma planilha clara, funcional e pronta para apresentação, elevando suas habilidades no Excel a um novo patamar.",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para realização deste curso.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/fluencia",
+        "titulo": "FluêncIA",
+        "area": "Inteligência Artificial",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Aprenda os fundamentos básicos da Inteligência Artificial (IA) Generativa de forma acessível e envolvente, desde a sua história até os conceitos essenciais. Explore suas aplicações da IA no dia a dia e em sua produtividade online. \n\nConteúdo desenvolvido em parceria com a MICROSOFT, com vídeos gravados pelos especialistas da empresa no Brasil. Este é um curso inicial para se aprofundar no mundo da IA e essencial para seguir com os estudos dos demais cursos oferecidos pela Escola Virtual sobre Inteligência Artificial.\n\nOs módulos deste curso são flexíveis e você pode estudar de acordo com seu interesse.\nPara emissão do CERTIFICADO é necessária a conclusão de todos os módulos e obter nota igual ou superior a 70% na avaliação final.",
+        "conteudo": "•Módulo 1 – O que é Inteligência Artificial?\n\nA história da IA\nSistemas Inteligentes\nMachine Learning (aprendizado de máquina)\nOnde estão os dados?\nDeep Learning (aprendizado profundo)\nPadrões de análises de dados\nRobôs e Internet das Coisas\nProcessamento de Linguagem Natural\nAprendizado supervisionado e não-supervisionado\nAlgoritmos\n\n\n•Módulo 2 – O que é IA Generativa?\n\nO que é Inteligência Artificial Generativa\nDiferença entre IA e IA Generativa\nGeração de Linguagem Natural\nConversão de texto para imagem com o uso de IA Generativa\nA IA e o futuro do mercado de trabalho\n\n\n•Módulo 3 – A evolução das buscas online\n\nO que é  busca online\nComo funcionam as buscas na internet\nO que muda nas buscas online com os recursos de IA\nComo fazer buscas online usando o Bing Chat\nDicas finais sobre buscas online\n\n\n•Módulo 4 – Como ser mais produtivo usando o Bing Chat\n\nPrimeiros passos para melhorar sua produtividade usando o Bing Chat\nDemocratizando a IA\nDicas finais sobre o Bing Chat\n\n\n•Módulo 5 – Ética em Inteligência Artificial\n\nAbertura\nUso da IA com ética e responsabilidade social\nA história da IA e seus recursos de acessibilidade\nIA responsável\nO uso ético da IA Generativa\n\n\n•Módulo 6 –  Copilot\n\nCopilot em Word\nCopilot em Power Point\nCopilot em Excel\nCopilot no Teams\nCopilot no Outlook",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para realização deste curso.\nEste é um curso incial para se aprofundar no mundo da IA e essencial para seguir com os estudos dos demais cursos oferecidos pela Escola Virtual sobre Inteligência Artificial.\n\n\n \n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/fotografias-com-dispositivos-moveis",
+        "titulo": "Fotografias com Dispositivos Móveis",
+        "area": "Tecnologia da Informação",
+        "duracao": "08h",
+        "nivel": "Iniciante",
+        "descricao": "O curso de Fotografias com Dispositivos Móveis é composto de seis aulas, nas quais você conhecerá o contexto histórico da fotografia, desde sua origem, em meados de 1826, até os tempos atuais, das tão conhecidas e já popularizadas fotos digitais.\nVocê aprenderá sobre criação e edição de imagens utilizando dispositivos móveis e terá base para fotografar e manipular fotos com o seu aparelho celular.\nNo decorrer do curso, você poderá realizar alguns exercícios que auxiliarão na sua aprendizagem sobre as principais técnicas abordadas em cada aula.\nAlém disso, você conhecerá um pouco sobre teoria das cores, definição e resolução de imagens digitais.\nAo finalizar este curso, você estará apto a tirar fotos com mais qualidade, utilizando seu celular, além de ter conhecimento para publicá-las nas redes sociais ou imprimi-las, se for o caso.",
+        "conteudo": "Aula 1 – Introdução\nAula 2 – Recursos dos Dispositivos Móveis\nAula 3 – Técnicas para Tirar Fotos\nAula 4 – Qualidade e Resolução de Imagem\nAula 5 – Fotos\nAula 6 – Publicação nas Redes Sociais e Impressão de Fotos",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/fundamentos-de-ti-hardware-e-software",
+        "titulo": "Fundamentos de TI: Hardware e Software",
+        "area": "Tecnologia da Informação",
+        "duracao": "07h",
+        "nivel": "Iniciante",
+        "descricao": "O objetivo deste curso é apresentar os conceitos básicos da informática, os componentes dos computadores, os sistemas lógicos e as principais funções de armazenamento e processamento que envolvem o poder computacional.\nTambém serão abordados os sistemas operacionais e os princípios de segurança da informação, essenciais para manter a privacidade e confiabilidade das informações.\nNeste curso, você entenderá como se deu a evolução da computação, como funcionavam as primeiras máquinas e o que é um hardware e um software, bem como qual é a diferença entre eles.\nVocê verá, também, os componentes internos e externos de um computador, além de analisar a montagem dessa máquina tão presente em nosso cotidiano.",
+        "conteudo": "Módulo 1 – Introdução ao sistema de computação\nMódulo 2 – Conceitos de hardware e software\nMódulo 3 – Prevenção e segurança",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/fundamentos-do-design-grafico",
+        "titulo": "Fundamentos do Design Gráfico",
+        "area": "Negócios e Inovação",
+        "duracao": "06h",
+        "nivel": "Iniciante",
+        "descricao": "O Design Gráfico é uma área que surgiu com o objetivo de facilitar a compreensão visual humana.\nSeu objeto de estudo vai desde a composição de imagens até a criação de comerciais, embalagens de produtos, livros impressos e digitais, vinhetas e anúncios para televisão.\nNeste curso introdutório, você será apresentado aos conceitos fundamentais do Design Gráfico, como composição, produção e tratamento de imagens, teoria das cores e tipografia.\nVocê verá, também, os diferentes tipos de formatos de arquivos de imagem existentes no contexto atual e aprenderá conceitos e ferramentas para a edição de imagens.\nSe você pretende atuar profissionalmente na área do Design Gráfico, mas ainda não fez nenhum curso na área, este conteúdo é indicado para você!",
+        "conteudo": "Tópico 1 – Princípios do Design Gráfico\n\nComposição de imagens (textura, formas e planos)\nConceitos de produção e tratamento de imagem\nTeoria das cores\nTipografia\n\n\nTópico 2 – Tipos e Formatos de Arquivos\n\nFormatos de arquivos de imagem (JPEG, PNG, GIF, BITMAP e TIFF)\nCompressão de imagens\nImagem vetorial\n\n\nTópico 3 – Ferramentas e Editores de Imagem\n\nConceitos de edição de imagem\nFiltros e efeitos\nConceito de camadas (layers)\nFerramentas para a edição de imagem",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/justica",
+        "titulo": "IA para Profissionais da Justiça",
+        "area": "Inteligência Artificial",
+        "duracao": "02h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, o participante será introduzido às múltiplas possibilidades de aplicação da Inteligência Artificial (IA) no âmbito jurídico, de forma a ampliar a eficiência e a qualidade de sua atuação profissional.\n\nAo longo das aulas, serão apresentados os benefícios da integração da IA aos processos judiciais, especialmente no tratamento e análise de diferentes tipos de dados, permitindo maior agilidade e precisão nas decisões.\n\nAs videoaulas constituem o ponto de partida para uma jornada essencial ao profissional do Direito, diante de um cenário cada vez mais permeado por tecnologias impulsionadas por IA. O domínio dessas ferramentas proporcionará ganhos significativos de eficiência, possibilitando a automatização de tarefas, a redução de custos operacionais e a concentração do jurista em atividades estratégicas, nas quais seu conhecimento jurídico agrega maior valor.\n\nMatricule-se agora mesmo!\nCurso livre de 2 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado\n\nVideoaulas cuidadosamente planejadas\nExplore as infinitas possibilidades da IA nos estudos\n\nAvaliação e Certificação\n\nRealize a avaliação final\nNecessário 70% de aproveitamento para aprovação\nCertificado gratuito após aprovação",
+        "conteudo": "Aula  1: IA: O que é e para que usar\nAula  2: Tipos de IA e casos reais de uso\nAula  3: Caso: análise de jurisprudência no TJRJ\nAula  4: Caso: MarIA no STF\nAula  5: Prompts: como usar a IA generativa \nAula  6: IA na prática: como resumir, pesquisar e analisar documentos\nAula  7: IA na prática: como resumir e transcrever uma audiência\nAula  8: Como personalizar a IA com agentes\nAula  9: Ética, inclusão e responsabilidade no uso de IA\nAula  10: Privacidade, proteção e segurança de dados no uso de IA",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso FluêncIA - Inteligência Artificial.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/iaempregos",
+        "titulo": "IA para seu novo emprego: Do currículo à entrevista",
+        "area": "Inteligência Artificial",
+        "duracao": "02h",
+        "nivel": "Iniciante",
+        "descricao": "O mercado de trabalho está mudando, e a Inteligência Artificial já é parte dessa transformação. Neste curso, você vai aprender a usar a IA de forma estratégica para conquistar uma vaga, mudar de carreira ou se destacar na função atual.\nCom exemplos práticos e linguagem acessível, você descobrirá como criar currículos de impacto, otimizar seu perfil no LinkedIn, encontrar oportunidades de emprego, entender e aplicar palavras-chave essenciais e até se preparar para entrevistas gerando perguntas e respostas com IA.\nAlém de ferramentas e técnicas, você vai desenvolver pensamento crítico e criatividade para usar a IA a seu favor, de maneira ética e eficiente.\nEste é o momento de se posicionar à frente e liderar sua própria trajetória profissional.\nPrepare-se para o futuro do trabalho!\n\nDetalhes:\n\nCurso livre de 2 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado\n\nVideoaulas cuidadosamente planejadas\nExplore as infinitas possibilidades da IA para uma nova oportunidade profissional",
+        "conteudo": "Aula 1 – Como recrutadores encontra você: O poder das palavras-chave\n• Como funcionam os filtros e buscas no LinkedIn\n• Exemplos práticos de buscas com palavras diferentes\n\nAula 2 – Como extrair palavras-chave de vagas com o Microsoft\n• Usando prompts no Copilot para extrair as habilidades mais valorizadas\n• Dicas para identificar termos técnicos e comportamentais\n\nAula 3 – Organize seu currículo em blocos e facilite a sua vida\n• Blocos estratégicos para um currículo eficiente\n• Como espelhar essas informações no LinkedIn\n\nAula 4 – Como usar Microsoft Copilot para reescrever e otimizar seu currículo\n• Como revisar e destacar palavras-chave\n• Diferenças entre currículo e LinkedIn: especificidade x abrangência\n\nAula 5 – Como usar o Copilot para se preparar para as entrevistas\n• Tipos de entrevista: técnica, cultural e comportamental\n• Como gerar perguntas e respostas com IA\n\nAula 6 – STARR – A fórmula para responder bem as entrevistas\n• Como estruturar respostas com clareza e impacto\n• Exemplo prático com uso de valores da empresa",
+        "detalhes": "Idade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/implementando-banco-de-dados",
+        "titulo": "Implementando Banco de Dados",
+        "area": "Análise de Dados",
+        "duracao": "15h",
+        "nivel": "Intermediário",
+        "descricao": "Neste curso, você verá uma introdução sobre a implementação de banco de dados, compreendendo suas particularidades, como a utilização do SQL Server.\nVocê conhecerá algumas terminologias que são aplicadas na parte da implementação de um banco de dados e o passo a passo necessário para sua implementação, para que você possa colocar em prática este conjunto indexado de informações.\nOs assuntos abordados neste curso vão desde noções de técnicas de modelagem de dados (com destaque aos bancos de dados relacionais) até aspectos conceituais, lógicos e físicos de um banco de dados.",
+        "conteudo": "Módulo 1 – Implementando o SQL Server\nMódulo 2 – Configuração do Banco de Dados\nMódulo 3 – Projetando um Banco de Dados",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso Modelagem de Dados.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/inclusividade",
+        "titulo": "Inclusividade",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "01h",
+        "nivel": "Iniciante",
+        "descricao": "O objetivo desse curso é trazer informação e conhecimento, iniciar uma jornada sobre o tema onde a ideia é rever nossos conceitos e analisar nossas diferenças e semelhanças, e, em cada descoberta, ampliar nossa consciência sobre o ser humano.\nA Inclusividade gera transformações profundas que impactam positivamente a vida de todos. Implica em criar um ambiente de inclusão aceitando a diversidade em todas as suas formas, o que tornará o ambiente humanizado. Enquanto a diversidade tem a ver com representatividade e está ligada a oferecer oportunidades para todos os perfis profissionais, a inclusão vai além e está ligada à instauração de uma mudança de cultura e comportamento em relação às pessoas diversas.",
+        "conteudo": "Aula 1 – O que é Diversidade, Equidade e Inclusão\nAula 2 – Inclusividade, vamos falar sobre isso?\nAula 3 – Marcadores Sociais e Interseccionalidade\nAula 4 – Crenças Limitantes: Desconstruir para Construir",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/inteligencia-artificial-e-o-novo-contexto-da-cultura-digital",
+        "titulo": "Inteligência Artificial e o Novo Contexto da Cultura Digital",
+        "area": "Inteligência Artificial",
+        "duracao": "20h",
+        "nivel": "Iniciante",
+        "descricao": "A inteligência artificial (também conhecida pela sigla IA) está no centro da pauta!\nNa sociedade atual, ela deixou de estar presente apenas nos filmes de ficção, centros de pesquisas ou empresas de tecnologia.\nA IA faz parte de nosso cotidiano, ainda que nem sempre notemos sua presença: ela está nos aplicativos de transporte que usamos, nos sistemas de assinatura de filmes on-line, nas redes sociais digitais, nas compras que fazemos na Internet, etc.\nEste curso apresenta um panorama do novo contexto da cultura digital, fortemente marcado por técnicas de inteligência artificial (modelos estatísticos de probabilidade).\nO conteúdo aborda, também, o que são direitos digitais, fala sobre a Lei de Acesso à Informação (LAI), o Marco Civil da Internet, a Lei Geral de Proteção de Dados Pessoais (LGPD) e traz materiais de referência para trabalhar o tema em sala de aula.\nO conteúdo é composto por quatro módulos, contendo vídeos, exemplos práticos e ilustrações.",
+        "conteudo": "Módulo 1 – Contexto e relevância\nMódulo 2 – Cultura digital na contemporaneidade\nMódulo 3 – Dados e direitos\nMódulo 4 – Inteligência artificial e suas possibilidades na Educação",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nAtenção\nEste curso foi desenvolvido em parceria com o Educadigital, que é uma organização da sociedade civil, referência mundial no desenvolvimento de ações e projetos de educação aberta na cultura digital.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/iaeduc",
+        "titulo": "Inteligência Artificial para Educadores",
+        "area": "Inteligência Artificial",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Transforme sua prática pedagógica.\nSeja um educador preparado para o presente e protagonista do futuro! Este curso foi criado especialmente para professores que desejam explorar o poder da Inteligência Artificial de forma prática, acessível e inspiradora, aplicando suas ferramentas desde o planejamento até a personalização do ensino.\n\nAo longo dessa jornada, você terá acesso a conteúdos cuidadosamente selecionados, pensados para a realidade da sala de aula. Descubra como a IA pode ser sua aliada na redução de tarefas repetitivas, na otimização de processos e, principalmente, na criação de experiências de aprendizagem mais significativas e envolventes.\n\nAo se inscrever, você dá um passo à frente na educação contemporânea e seus alunos sentirão essa diferença!\n\nO curso é dividido em cinco módulos dinâmicos, com videoaulas e materiais de apoio prontos para serem aplicados no seu cotidiano. Tudo isso com uma linguagem clara e foco total no seu desenvolvimento profissional. \n\nNão fique para trás. A educação está mudando e você pode liderar essa transformação. \nMatricule-se agora!\n\n\nDetalhes:\n\nCurso livre de 4 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado\n\nVideoaulas cuidadosamente planejadas\nExplore as infinitas possibilidades da IA nos estudos\n\nAvaliação e Certificação\n\nRealize a avaliação final\nNecessário 70% de aproveitamento para aprovação\nCertificado gratuito após aprovação",
+        "conteudo": "Módulo 1 – O papel da inteligência artificial no ensino superior;\nAula 1 – IA no ensino superior\nAula 2 - Usando a IA para ajudar em sala de aula\n\nMódulo 2 – Explore novas formas de ensino com IA;\nAula 3 - O cenário atual\nAula 4 - Como estimular o uso de IA pelos alunos\n\nMódulo 3 – Prepare-se para o futuro com IA;\nAula 5 - Colaborando com a IA \nAula 6 -  Recomendações para desenvolver habilidades em seus alunos\n\nMódulo 4 – Aceleradores de aprendizado: casos de uso da IA para melhorar sua aula;\nAula 7 -  Crie suas aulas com o Copilot\nAula 8 - Oriente seus alunos usando o Progresso em Pesquisa\nAula 9 - Cultive o bem-estar da sua turma com o Reflect\nAula 10 - Aprimore a fluência leitora e a compreensão de textos com o Progresso de Leitura\nAula 11 - Aprimore as habilidades de comunicação com o Progresso de Discurso\n\nMódulo 5 – Conclusão.\nAula 12 - O uso da IA para acelerar o desenvolvimento humano",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso FluêncIA - Inteligência Artificial.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/iaestudantes",
+        "titulo": "Inteligência Artificial para Estudantes",
+        "area": "Inteligência Artificial",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Vivemos em um mundo cada vez mais movido pela Inteligência Artificial e você pode estar à frente desse tempo. Neste curso, você vai aprender a integrar a IA ao seu dia a dia, aplicando-a desde tarefas simples até processos mais complexos, sem abrir mão da sua criatividade e do pensamento crítico.\n\nCom exemplos práticos, casos reais e linguagem acessível, você vai descobrir como a IA pode se tornar sua assistente pessoal, potencializando sua produtividade e ampliando suas possibilidades no estudo, no trabalho e nas atividades pessoais.\n\nPrepare-se para mergulhar em análises de texto, simulações profissionais, resolução de problemas e até no aprendizado de novos idiomas! Cada aula é uma oportunidade de evolução com depoimentos inspiradores e atividades que aproximam você da prática real.\n\nEsteja entre os que lideram o futuro. Matricule-se agora!\n\n\nDetalhes:\n\nCurso livre de 4 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado\n\nVideoaulas cuidadosamente planejadas\nExplore as infinitas possibilidades da IA nos estudos\n\nAvaliação e Certificação\n\nRealize a avaliação final\nNecessário 70% de aproveitamento para aprovação\nCertificado gratuito após aprovação",
+        "conteudo": "Aula 1 – O que é o Copilot e como acessá-lo para seus estudos\n\n\nAula 2 – Como a Daniella aprende com seu assistente de IA\n\n\nAula 3 - Como fazer pesquisa acadêmica com IA\n\n\nAula 4 - Prepare-se para provas e outras avaliações com IA\n\n\nAula 5 - Como o Rafael organiza seus estudos com a ajuda da IA\n\n\nAula 6 - Planeje e organize seu estudo com IA\n\n\nAula 7 - Como a Manoela se desafia no estudo acadêmico com IA\n\n\nAula 8 - Análise de textos e artigos com IA\n\n\nAula 9 - Como o Guilherme simula sua prática profissional com IA\n\n\nAula 10 - Simule práticas da sua profissão com IA\n\n\nAula 11 - Como o João Pedro aprende a resolver problemas com auxílio da IA\n\n\nAula 12 - Como fazer uma pesquisa de mercado com IA\n\n\nAula 13 - Aprenda ou melhore seus idiomas com IA",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso FluêncIA - Inteligência Artificial.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/ONGS",
+        "titulo": "Inteligência Artificial para ONGs",
+        "area": "Inteligência Artificial",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "O curso Inteligência Artificial para ONGs foi criado especialmente para organizações que desejam potencializar sua atuação social com o uso estratégico, ético e acessível da IA. Se sua ONG busca eficiência, inovação e sustentabilidade, este curso é para você.\n\nAo longo de três trilhas complementares, você vai aprender a:\n\n•Aplicar ferramentas de IA, como o Copilot, em projetos reais;\n•Utilizar prompts prontos para facilitar tarefas do dia a dia;\n•Planejar e validar sua Teoria da Mudança com mais clareza;\n•Monitorar, avaliar e melhorar resultados continuamente com apoio da IA.\n\nCom conteúdos práticos, exemplos aplicados e materiais de apoio, sua organização estará preparada para estruturar projetos com mais inteligência, tomar decisões com base em dados e ampliar seu impacto socioambiental.\n\nComece agora e leve sua ONG para o próximo nível com o poder da Inteligência Artificial!\n \nCurso livre de 4 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado\n\nVideoaulas cuidadosamente planejadas\nExplore as infinitas possibilidades da IA nos estudos\n\nAvaliação e Certificação\n\nRealize a avaliação final\nNecessário 70% de aproveitamento para aprovação\nCertificado gratuito após aprovação",
+        "conteudo": "Curso composto por três trilhas:\n\nTrilha 1 - Gestão de Projetos de Socioambientais com IA - Caso Ecofuturo Sustentável\n\nTrilha 2 - Teoria da Mudança utilizando Inteligência Artificial\n\nTrilha 3 -  Uso de Inteligência Artificial no Monitoramento e Avaliação de Projetos",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso FluêncIA - Inteligência Artificial.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/pmes",
+        "titulo": "Inteligência Artificial para Pequenas e Médias Empresas",
+        "area": "Inteligência Artificial",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "A inteligência artificial cada vez mais presente nos negócios, se torna essencial para quem busca aumentar a produtividade, reduzir os custos operacionais, otimizar fluxos de trabalho e personalizar preferências e comportamentos com objetivo de melhorar a satisfação dos clientes. \n \nNeste curso você aprenderá como automatizar suas tarefas, tomar decisões mais inteligentes e criar soluções inovadoras para seus clientes, economizando seu tempo, dinheiro e outros recursos, impulsionando a eficiência do seu negócio e aumentando sua competitividade no mercado.",
+        "conteudo": "•Aula 1 – IA para alavancar o seu negócio\n\n•Aula 2 – Aprenda a escrever bons prompts\n\n•Aula 3 – Prompts: Casos de uso\n\n•Aula 4 – IA no seu smartphone\n\n•Aula 5 – Como resumir e-mails no outlook\n\n•Aula 6 – Como resumir documentos\n\n•Aula 7 – Como criar e gerir seu fluxo de caixa\n\n•Aula 8 – Como gerar uma campanha de marketing em mídias sociais\n\n•Aula 9 – Continue a acelerar o crescimento da sua empresa",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso FluêncIA - Inteligência Artificial.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/introducao-a-administracao",
+        "titulo": "Introdução à Administração",
+        "area": "Negócios e Inovação",
+        "duracao": "12h",
+        "nivel": "Iniciante",
+        "descricao": "Os primeiros textos dedicados à Administração Científica foram escritos no século XVIII. Desde então, diferentes Teorias Administrativas foram surgindo e passaram a usar métodos científicos, apropriando-se das técnicas de observação, apuração e experimentação, com o objetivo de melhorar os sistemas produtivos. \nEste curso foi elaborado de forma a apresentar conceitos estratégicos em relação ao tema, como sistemas produtivos, organização e processo de administração, bem como as principais teorias administrativas e o papel que se espera de gestores no contexto produtivo do Século XXI.",
+        "conteudo": "Capítulo 1 – Administração e Organizações\n\t\nTópico 1: Processos Produtivos\n\t\t\nEvolução e Criação de Processos Produtivos\n\n\nTópico 2: Teorias Administrativas\n\t\t\nTeoria da Administração Científica – Ênfase nas Tarefas\nTeoria Clássica e Teoria Neoclássica – Ênfase na Estrutura Organizacional\nTeoria das Relações Humanas – Ênfase nas Pessoas\nTeoria da Contingência – Ênfase na Tecnologia\n\n\nTópico 3: Organização\n\t\t\nConceito e características de uma organização\n\n\n\n\nCapítulo 2 – Recursos Internos e Processo de Agregação de Valor\n\t\nTópico 1: Administração\n\t\t\nProcesso de administração\nA Administração, os recursos e as pessoas\n\n\nTópico 2: Gestão de Pessoas e Potencial Humano\n\t\t\nGestão de pessoas\nPotencial humano\n\n\nTópico 3: Materiais e Capitais\n\t\t\nConceito de recursos materiais\nCategorias e classificações\nConceito de capitais\n\n\nTópico 4: Informações\n\t\t\nConceito de informações\nImportância de um sistema de informações competente\nConceito de gestão de informações\n\n\n\n\nCapítulo 3 – Princípios Institucionais\n\t\nTópico 1: Papel do Gestor\n\t\t\nPrincipais funções do gestor\nMétodo PDCA\nRelação entre a imagem da organização e o papel do gestor\n\n\nTópico 2: Princípios Institucionais\n\t\t\nPrincípios institucionais\nImportância de missão, visão e valores",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/introducao-a-analise-de-dados-microsoft-power-bi",
+        "titulo": "Introdução à Análise de Dados - Microsoft Power BI",
+        "area": "Análise de Dados",
+        "duracao": "05h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, você conhecerá as principais atribuições de um analista de dados, suas habilidades, tarefas e processos com os quais ele trabalha e terá uma breve explanação teórica sobre a análise de dados.\nO Microsoft Power BI é uma coleção de serviços de software, aplicativos e conectores que funcionam juntos para tornar fontes de dados não relacionadas em informações coerentes, visualmente imersivas e interativas.\nVocê verá como o conjunto de ferramentas e serviços do Power BI é usado por um analista de dados para contar uma história convincente por meio de relatórios e painéis, para que decisões confiáveis possam ser tomadas.",
+        "conteudo": "Módulo 1 – Dados e Informações\nMódulo 2 – Visão Geral da Análise de Dados\nMódulo 3 – Principais Categorias da Análise de Dados\nMódulo 4 – Diferentes Funções Exercidas no Trabalho com Dados\nMódulo 5 – Tarefas de um Analista de Dados\nMódulo 6 – Usar o Power BI\nMódulo 7 – Blocos de construção do Power BI\nMódulo 8 – Tour e uso do serviço do Power BI",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/introducao-a-gestao-de-projetos",
+        "titulo": "Introdução à Gestão de Projetos",
+        "area": "Negócios e Inovação",
+        "duracao": "10h",
+        "nivel": "Iniciante",
+        "descricao": "O que se conhece genericamente como “Gerenciamento de Projetos” é, na prática, um conjunto de regras e de boas práticas estabelecidas para se realizar projetos da melhor forma possível, independentemente do tamanho e complexidade deles.\nTrata-se, portanto, de uma metodologia voltada para a eficiência na realização de tarefas, que vem sendo aprimorada ao longo do tempo.\nEste curso foi elaborado com o objetivo de apresentar os conceitos fundamentais referentes ao tema, com destaque para a definição e caracterização do termo “projeto” e da apresentação do ciclo de vida dos projetos e das nove áreas do conhecimento, definidas pelo Project Management Institute (PMI), instituição internacional que se dedica ao estudo e à disseminação dos melhores métodos e técnicas de gerenciamento de projetos.",
+        "conteudo": "Capítulo 1 – Introdução\n\nTópico 1: Conceito\n\t\t\nHistórico do gerenciamento de projetos\nOrigem e definição de projeto\nCaracterísticas dos projetos\n\n\nTópico 2: Gerenciamento\n\t\t\nMotivos pelos quais gerenciar projetos nas empresas\nNove áreas de conhecimento\n\n\n\n\nCapítulo 2 – Caracterização\n\nTópico 1: Fases\n\t\t\nFases do gerenciamento\nCiclo de vida e início do projeto\nSeleção e priorização de projetos\n\n\nTópico 2: Planejamento\n\t\t\nFerramentas e técnicas de planejamento\nDesenvolvimento do cronograma\nEstimativa dos custos\nGerenciamento dos riscos\n\n\n\n\nCapítulo 3 – Considerações Práticas\n\nTópico 1: Partes interessadas (stakeholders)\n\t\t\nPartes interessadas de um projeto\nPartes interessadas positivas e negativas\n\n\nTópico 2: Habilidades do gerente e da equipe de Projetos\n\t\t\nHabilidades do gerente de projetos\n\n\nTópico 3: Fatores de sucesso e fracasso\n\t\t\nFatores de sucesso e de fracasso",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/introducao-a-programacao-orientada-a-objetos-poo",
+        "titulo": "Introdução à Programação Orientada a Objetos (POO)",
+        "area": "Programação",
+        "duracao": "05h",
+        "nivel": "Intermediário",
+        "descricao": "O objetivo deste curso é apresentar o conceito da programação orientada a objetos e as diferenças entre a programação estruturada e a POO, que surgiu da necessidade de deixar a programação mais fácil para os desenvolvedores de software.\nNeste curso, vamos abordar os fundamentos, os quatro pilares da POO (que são a abstração, o encapsulamento, a herança e o polimorfismo) e você também conhecerá alguns exemplos de linguagens orientadas a objeto, como o Java, o C++ e o C#.\nTudo isso será abordado de uma forma bem didática e com exemplos para você perceber que Programação Orientada a Objetos pode ser compreendida por todos, de uma maneira bem descomplicada!",
+        "conteudo": "Módulo 1 – Programação estruturada versus orientada a objetos\nMódulo 2 – Os quatro pilares da programação orientada a objetos\nMódulo 3 – Linguagens orientadas a objeto",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/introducao-ao-scratch-linguagem-de-programacao-na-computacao-criativa",
+        "titulo": "Introdução ao Scratch: Linguagem de Programação na Computação Criativa",
+        "area": "Educação e Tecnologia",
+        "duracao": "06h",
+        "nivel": "Iniciante",
+        "descricao": "A palavra \"scratch\" surgiu na cultura hip-hop e se refere ao movimento manual, feito pelos DJs, de girar discos de vinil para a frente e para trás, para modificar, mesclar e adaptar músicas e batidas, criando versões remixadas.\nNa computação, \"scratch\" refere-se a pedaços reutilizáveis de softwares, que podem ser facilmente combinados e compartilhados.\nInteressante, não é mesmo? E tudo isso vai fazer muito mais sentido quando você começar a utilizar a linguagem de programação Scratch e constatar que, para programar, basta arrastar os blocos e encaixá-los, de acordo com o que você quer que o programa realize.\nNeste curso, você vai ter a oportunidade de conhecer os principais conceitos e comandos da linguagem, a comunidade Scratch e seu ambiente de programação.\nVocê vai aprender a criar animações e jogos simples e ver como é possível começar a programar no Scratch, tendo como base projetos de outros usuários da comunidade.",
+        "conteudo": "Introdução\nMódulo 1 – Conhecendo o Scratch\nMódulo 2 – Comece a Programar\nMódulo 3 – Integração do Scratch à Proposta Pedagógica\nMódulo 4 – Desenvolvendo Competências e Habilidades com o Scratch\nMódulo 5 – Reflexões Finais e Sistematização",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/lei-geral-de-protecao-de-dados-lgpd",
+        "titulo": "Lei Geral de Proteção de Dados (LGPD)",
+        "area": "Negócios e Inovação",
+        "duracao": "02h",
+        "nivel": "Iniciante",
+        "descricao": "A Lei Geral de Proteção de Dados (LGPD) é a lei que garante a proteção aos dados pessoais de indivíduos ao redor do mundo e segue os padrões de legislações internacionais referências no tema.\nTrata-se da Lei Federal 13.709/2018, aprovada em agosto de 2018 e que entrou em vigor em setembro de 2020.\nNeste curso, você vai aprender que o tratamento de dados pessoais é muito importante para proteger os indivíduos de exposições abusivas ou desnecessárias de seus dados.\nVocê também vai saber que a LGPD pode trazer impactos positivos e negativos para as empresas, uma vez que os consumidores dão muita importância à proteção de seus dados pessoais e isto pode beneficiar ou prejudicar a imagem de uma empresa no mercado, dependendo da forma como ela trata as informações de seus clientes. Em caso de mau uso dos dados, a empresa pode ser responsabilizada e, se for condenada, haverá aplicação de multas, além de outras consequências.\nNo decorrer do curso haverá alguns exercícios para fixação dos conteúdos abordados.",
+        "conteudo": "Módulo 1 – Apresenta a LGPD e conceitua o que são dados pessoais\nMódulo 2 – O papel dos indivíduos neste cenário e como os dados pessoais são tratados\nMódulo 3 – Direitos dos Titulares e as sanções que podem ocorrer em caso de descumprimento das normas",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nEste curso foi disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria com a Opice Blum, que é um escritório de advocacia especializado em Direito Digital e Proteção de Dados e com a LEO, empresa que atua no mercado corporativo de e-learning.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/letramento-digital",
+        "titulo": "Letramento Digital",
+        "area": "Tecnologia da Informação",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, você dará os primeiros passos rumo ao mundo digital, pois terá a oportunidade de conhecer diferentes práticas que podem facilitar o seu acesso aos computadores.\nVocê vai aprender desde o que é um computador até como conectar-se à Internet. Conhecerá algumas das principais ferramentas digitais, como o e-mail. Será apresentado à rede mundial de computadores, mais conhecida como Word Wide Web (www) e saberá como utilizá-la usando um navegador web. Além disso, mostraremos as principais ferramentas de busca e ensinaremos a usá-las, de forma eficaz.\nOutros assuntos que serão abordados neste curso:\n• Aplicativos da web usados para envio de mensagens instantâneas\n• Riscos de segurança que você pode enfrentar ao usar a Internet\n• Golpes on-line e como evitá-los \n• Melhores práticas para compartilhar informações on-line\n• Cyberbullying\n• Serviços de nuvem, como o OneDrive\n• Colaborar com outras pessoas em documentos do Word\n• Usar o Microsoft Outlook para gerenciar suas tarefas, tempo e contatos\n \nTodo o conteúdo do curso é explorado por meio de vídeos. São mais de 80, o que torna este curso bastante dinâmico e bem prático!\nAo final de cada módulo do curso há um Quiz com cinco questões para testar seus conhecimentos.",
+        "conteudo": "Módulo 1 – Trabalhe com computadores\nMódulo 2 – Acesse informações on-line\nMódulo 3 – Comunique-se on-line\nMódulo 4 – Participe on-line\nMódulo 5 – Crie conteúdo digital\nMódulo 6 – Colabore e gerencie conteúdo digitalmente",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/lingua-portuguesa-sem-complicacoes",
+        "titulo": "Língua Portuguesa sem Complicações",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "20h",
+        "nivel": "Iniciante",
+        "descricao": "Este curso foi desenvolvido especialmente para você estudar os aspectos da língua portuguesa que mais causam dúvidas.\nEsperamos que você aprimore sua competência comunicativa, compreendendo as diferenças entre situações formais e informais e reconhecendo a norma culta como uma ferramenta essencial para escrever ou falar com desenvoltura.\nEm nosso curso serão abordados temas, como a competência comunicativa, as principais dúvidas de português, regras de acentuação gráfica, entre outros.\nAo longo dos módulos, além da teoria, você encontrará dicas práticas e exercícios de fixação.\nA expectativa é que, ao final do curso, você entenda melhor o funcionamento da língua portuguesa e tenha condições de aplicar os conhecimentos adquiridos na comunicação do dia a dia.",
+        "conteudo": "Módulo 1 – Introdução\nMódulo 2 – Língua Portuguesa\nMódulo 3 – A Lógica da Acentuação\nMódulo 4 – Linguagem Falada X Escrita\nMódulo 5 – Regência\nMódulo 6 – Primeira Revisão\nMódulo 7 – Crase\nMódulo 8 – Colocação Pronominal\nMódulo 9 – Concordância Nominal e Verbal\nMódulo 10 – Segunda Revisão\nMódulo 11 – Micos de Linguagem\nMódulo 12 – Coesão e Coerência Textual\nMódulo 13 – Revisão Final\nMódulo 14 – Referências Bibliográficas",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/linguagem-de-programacao-python-basico",
+        "titulo": "Linguagem de Programação Python - Básico",
+        "area": "Programação",
+        "duracao": "18h",
+        "nivel": "Iniciante",
+        "descricao": "O objetivo deste curso é articular teoria e prática do raciocínio lógico por meio da Linguagem de Programação Python, desenvolvendo programas básicos em modo console, apresentando, de forma simples, a plataforma de desenvolvimento PyCharm.\nA linguagem de programação Python vem crescendo muito nos últimos anos devido à sua simplicidade e, principalmente, à sua grande compatibilidade, pois funciona bem na maioria dos sistemas operacionais.\nO curso começa de uma forma bem didática, explicando o que é o raciocínio lógico e mostrando que a lógica está presente em nosso cotidiano em diversas situações.\nEm seguida, passamos para a etapa de download da ferramenta, instalação e configurações iniciais, para, então, abordar o conteúdo mais técnico.",
+        "conteudo": "Módulo 1 – Introdução à Lógica de Programação\nMódulo 2 – Introdução à Linguagem de Programação Python\nMódulo 3 – Estrutura básica da linguagem Python, declaração de variáveis e tipos de dados\nMódulo 4 – Estruturas lógicas\nMódulo 5 – Funções\nMódulo 6 – Outros recursos",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso Introdução à Programação Orientada a Objetos (POO).\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/matematica-financeira-com-o-uso-da-hp-12c",
+        "titulo": "Matemática Financeira com o uso da HP 12C",
+        "area": "Produtividade",
+        "duracao": "20h",
+        "nivel": "Iniciante",
+        "descricao": "Com diferentes aplicações no sistema econômico, a Matemática Financeira está muito presente em questões do nosso dia a dia. \nÉ o caso do financiamento de uma casa, das compras realizadas com cartão de crédito, de investimento em ações, entre muitos outros exemplos de movimentações que envolvem juros, ganho de capital, porcentagens etc.\nEste curso foi desenvolvido para que você possa aprender conceitos básicos dessa disciplina por meio da calculadora HP 12C. Além das explicações teóricas, há exemplos práticos e exercícios para ajudá-lo a fixar os conceitos que podem ser aplicados tanto em sua vida pessoal quanto na profissional. \nVocê verá ainda as principais funções da calculadora. Para isso, começará pelas operações mais simples até chegar a cálculos mais complexos. \nNo total, o curso está dividido em treze módulos que apresentam os principais temas da Matemática Financeira, entre eles, juros simples, capitalização composta, desconto e conceito de taxas.",
+        "conteudo": "Módulo 1 – Introdução\nMódulo 2 – Principais Funções da HP 12C\nMódulo 3 – Operações Básicas\nMódulo 4 – Juros Simples\nMódulo 5 – Montante e Valor Atual\nMódulo 6 – Capitalização Composta ou Exponencial\nMódulo 7 – Taxas Equivalentes\nMódulo 8 – Prestações ou Rendas\nMódulo 9 – Taxa Interna de Retorno\nMódulo 10 – Coeficientes\nMódulo 11 – Desconto\nMódulo 12 – Conceito de Taxas de Juros\nMódulo 13 – Bibliografia",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-excel-2016-avancado",
+        "titulo": "Microsoft Excel 2016 - Avançado",
+        "area": "Produtividade",
+        "duracao": "30h",
+        "nivel": "Avançado",
+        "descricao": "Nos cursos de Excel 2016 Básico e Intermediário, você aprendeu sobre diversos recursos desse aplicativo que, com certeza, o auxiliaram a otimizar suas planilhas eletrônicas.\nNeste curso, você conhecerá novos recursos, como nome (utilizado em células com fórmulas), subtotal, filtro avançado, importação e exportação de dados, cenários, análise rápida, entre outros, que foram aprimorados para esta versão.\nApresentaremos uma forma de personalizar a Faixa de Opções, por meio da criação de guias, grupos e adições dos comandos mais utilizados por você, que passará a acessá-los com poucos cliques.\nAlém disso, você aprenderá sobre funções financeiras, estatísticas e trabalhará com funções aninhadas, de maneira que o raciocínio seja aprimorado para situações mais complexas. Serão apresentadas as ferramentas para gravar macros e executá-las, através de botões ou atalhos pré-definidos.\nVocê também aprenderá a utilizar recursos, como tabela dinâmica, solver e proteção de planilha e pasta de trabalho, que, combinados com o recurso de validação de dados e macro, oferecem um resultado sofisticado. Por fim, aprenderá, também, a criar formulários para consulta e visualização de dados.\nEsperamos que todos os conhecimentos desenvolvidos durante este curso sejam um estímulo para outras aprendizagens.",
+        "conteudo": "Módulo 1 – Trabalhando com nomes\nMódulo 2 – Importação de dados\nMódulo 3 – Validação usando auditoria\nMódulo 4 – Solver e funções\nMódulo 5 – Funções e banco de dados\nMódulo 6 – Funções, macros e formulários",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Microsoft Excel 2016 – Básico e Microsoft Excel 2016 – Intermediário.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-excel-2016-basico",
+        "titulo": "Microsoft Excel 2016 - Básico",
+        "area": "Produtividade",
+        "duracao": "15h",
+        "nivel": "Iniciante",
+        "descricao": "O Excel é um dos mais famosos e utilizados aplicativos de planilhas eletrônicas do mundo!\nNeste curso introdutório serão abordados temas, como formatação de planilhas e de gráficos, classificação de dados e aplicação de fórmulas e funções.\nSe você precisa dar os primeiros passos no uso de uma ferramenta de auxílio à execução de trabalhos que envolvam cálculos matemáticos, este é o curso certo!",
+        "conteudo": "Módulo 1 – Introdução\nMódulo 2 – Editando a pasta de trabalho ou a planilha\nMódulo 3 – Formatando tabelas e células\nMódulo 4 – Trabalhando com fórmulas\nMódulo 5 – Gráficos",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-excel-2016-intermediario",
+        "titulo": "Microsoft Excel 2016 - Intermediário",
+        "area": "Produtividade",
+        "duracao": "20h",
+        "nivel": "Intermediário",
+        "descricao": "O Excel é um dos mais famosos e utilizados aplicativos de planilhas eletrônicas do mundo!\nO Excel 2016, que integra o Pacote Office 2016, foi lançado no segundo semestre de 2015 com o Windows 10 e trouxe novas e poderosas funcionalidades.\nNeste curso você aprenderá a criar modelos de pastas de trabalho, usar funções e a inserir elementos gráficos em suas planilhas eletrônicas.",
+        "conteudo": "Módulo 1 – Modelo de pasta de trabalho\nMódulo 2 – Funções\nMódulo 3 – Trabalhando com elementos gráficos",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso Microsoft Excel 2016 – Básico.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-onedrive",
+        "titulo": "Microsoft Office 365 - Conhecendo o OneDrive",
+        "area": "Produtividade",
+        "duracao": "01h",
+        "nivel": "Iniciante",
+        "descricao": "O Office 365 é uma coleção de aplicativos da Microsoft que reúne as melhores ferramentas para as pessoas trabalharem de forma colaborativa e produtiva.\nEste conteúdo é composto de sete vídeos, nos quais você aprenderá algumas funcionalidades da ferramenta OneDrive, para que possa trabalhar, de maneira eficiente, com arquivos na nuvem.\nATENÇÃO: Seus conhecimentos serão testados por meio de um Quiz e não de uma avaliação e, ao final, você receberá um Certificado de Participação.",
+        "conteudo": "Vídeo 1 – Conhecendo o OneDrive\nVídeo 2 – Salvar uma pasta de trabalho no OneDrive for Business\nVídeo 3 – Abrir uma planilha do Excel em um dispositivo iOS\nVídeo 4 – Editar uma planilha do Excel em um dispositivo iOS\nVídeo 5 – Editar uma planilha usando um telefone Android\nVídeo 6 – Compartilhar uma planilha com colegas de equipe no OneDrive for Business\nVídeo 7 – Coeditar uma planilha usando o Excel Online",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-onenote",
+        "titulo": "Microsoft Office 365 - Conhecendo o OneNote",
+        "area": "Produtividade",
+        "duracao": "01h",
+        "nivel": "Iniciante",
+        "descricao": "O Office 365 é uma coleção de aplicativos da Microsoft que reúne as melhores ferramentas para as pessoas trabalharem de forma colaborativa e produtiva.\nEste conteúdo é composto de sete vídeos, nos quais você aprenderá algumas funcionalidades da ferramenta OneNote, para que possa trabalhar, de maneira eficiente, com um bloco de anotações digital.\nATENÇÃO: Seus conhecimentos serão testados por meio de um Quiz e não de uma avaliação e, ao final, você receberá um Certificado de Participação.",
+        "conteudo": "Vídeo 1 – Conhecendo o OneNote\nVídeo 2 – Faça notas do jeito que quiser\nVídeo 3 – Insira fotos, arquivos e vídeos\nVídeo 4 – Crie páginas, sessões e blocos de notas\nVídeo 5 – Pesquise e encontre notas\nVídeo 6 – Organize suas notas\nVídeo 7 – Compartilhe uma página com outras pessoas",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-outlook",
+        "titulo": "Microsoft Office 365 - Conhecendo o Outlook",
+        "area": "Produtividade",
+        "duracao": "01h",
+        "nivel": "Iniciante",
+        "descricao": "O Office 365 é uma coleção de aplicativos da Microsoft que reúne as melhores ferramentas para as pessoas trabalharem de forma colaborativa e produtiva.\nEste conteúdo é composto de sete vídeos, nos quais você aprenderá algumas funcionalidades da ferramenta Outlook, para que possa trabalhar, de maneira eficiente, com e-mail.\nATENÇÃO: Seus conhecimentos serão testados por meio de um Quiz e não de uma avaliação e, ao final, você receberá um Certificado de Participação.",
+        "conteudo": "Vídeo 1 – Conhecendo o Outlook\nVídeo 2 – Redija um e-mail\nVídeo 3 – Compartilhando por e-mail\nVídeo 4 – Exibir e-mail não lido\nVídeo 5 – Responder mensagens de e-mail\nVídeo 6 – Pesquisar ou filtrar seu e-mail\nVídeo 7 – Criar uma assinatura de e-mail",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-planner",
+        "titulo": "Microsoft Office 365 - Conhecendo o Planner",
+        "area": "Produtividade",
+        "duracao": "01h",
+        "nivel": "Iniciante",
+        "descricao": "O Office 365 é uma coleção de aplicativos da Microsoft que reúne as melhores ferramentas para as pessoas trabalharem de forma colaborativa e produtiva.\nEste conteúdo é composto de sete vídeos, nos quais você aprenderá algumas funcionalidades da ferramenta Planner, para que possa trabalhar, de maneira eficiente, com a organização do trabalho em equipe.\nATENÇÃO: Seus conhecimentos serão testados por meio de um Quiz e não de uma avaliação e, ao final, você receberá um Certificado de Participação.",
+        "conteudo": "Vídeo 1 – Conhecendo o Planner\nVídeo 2 – Criando um novo plano\nVídeo 3 – Adicionando novos membros\nVídeo 4 – Adicionando um novo bucket\nVídeo 5 – Visualizando o Planner\nVídeo 6 – Visualizando minhas tarefas\nVídeo 7 – Utilizando o Hub do Planner",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-office-365-conhecendo-o-teams",
+        "titulo": "Microsoft Office 365 - Conhecendo o Teams",
+        "area": "Produtividade",
+        "duracao": "01h",
+        "nivel": "Iniciante",
+        "descricao": "O Office 365 é uma coleção de aplicativos da Microsoft que reúne as melhores ferramentas para as pessoas trabalharem de forma colaborativa e produtiva.\nEste curso é composto de sete vídeos, nos quais você aprenderá algumas funcionalidades da ferramenta Teams, para que possa trabalhar, de maneira eficiente, com uma plataforma de comunicação e colaboração no local de trabalho.\nATENÇÃO: Seus conhecimentos serão testados por meio de um Quiz e não de uma avaliação e, ao final, você receberá um Certificado de Participação.",
+        "conteudo": "Vídeo 1 – Integrar a Equipe\nVídeo 2 – Equipes e canais\nVídeo 3 – Usando guias\nVídeo 4 – Conversas produtivas\nVídeo 5 – Chamadas e conversas privadas\nVídeo 6 – Reunir agora\nVídeo 7 – Agendar reunião",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-powerpoint-2016-avancado",
+        "titulo": "Microsoft PowerPoint 2016 - Avançado",
+        "area": "Produtividade",
+        "duracao": "08h",
+        "nivel": "Avançado",
+        "descricao": "Neste curso, você conhecerá novos elementos e as funções disponíveis para enriquecer ainda mais as suas apresentações!\nEste curso está organizado em quatro módulos. O primeiro, aborda o uso de objetos gráficos, como o SmartArt, a utilização de vídeos, sons, entre outros elementos.\nNo segundo módulo, você aprenderá a criar uma nova apresentação, com base em um conjunto de imagens chamado Álbum de Fotografias. A grande vantagem de utilizar esse recurso é que todas as imagens são formatadas de uma só vez!\nNa sequência, você vai aprender a trabalhar com tabelas e planilhas, para ajudá-lo(a) a apresentar seus dados de forma mais organizada. Também conhecerá os procedimentos para inserção de cabeçalho e rodapé, botões de ação e hiperlink.\nPor fim, você conhecerá outros recursos, como slide mestre, linhas de grade e transmissão da apresentação.\nUtilizando todos esses recursos que o PowerPoint 2016 oferece, você economizará tempo e criará apresentações bem sofisticadas.\nAo longo do curso, você será convidado a solucionar uma série de exercícios para que o processo de ensino e aprendizagem seja mais eficaz e significativo.",
+        "conteudo": "Módulo 1 – SmartArt\nMódulo 2 – Álbum de Fotografias\nMódulo 3 – Tabelas e Planilhas\nMódulo 4 – Slide Mestre",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso Microsoft PowerPoint 2016 - Básico.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-powerpoint-2016-basico",
+        "titulo": "Microsoft PowerPoint 2016 - Básico",
+        "area": "Produtividade",
+        "duracao": "08h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso você encontrará atividades importantes para aprimorar seus conhecimentos sobre o PowerPoint!\nVocê pode criar, editar e gerenciar apresentações trabalhando com elementos gráficos, como imagens de arquivo, imagens do clip-art, formas e ferramentas, que o(a) auxiliarão na localização e revisão de textos.\nVocê verá, também, como trabalhar com elementos gráficos, caixa de texto, formatação de texto, marcadores, numeração e edição de WordArt.\nVocê aprenderá, de forma simples, a aprimorar suas apresentações, aplicando efeitos de animação e transição de slides, revisão ortográfica, entre outras ações.\nNo decorrer do curso, você será convidado(a) a solucionar uma série de exercícios para ajudar na fixação dos conceitos desenvolvidos durante os módulos.",
+        "conteudo": "Módulo 1 – Iniciando o PowerPoint\nMódulo 2 – Editando apresentações\nMódulo 3 – Trabalhando com elementos gráficos\nMódulo 4 – Aprimorando apresentações",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-word-2016-avancado",
+        "titulo": "Microsoft Word 2016 - Avançado",
+        "area": "Produtividade",
+        "duracao": "08h",
+        "nivel": "Avançado",
+        "descricao": "Nos cursos Microsoft Word 2016 - Básico e Microsoft Word 2016 - Intermediário você teve uma visão dos principais recursos do aplicativo, como comandos, guias e formatações fundamentais que o(a) auxiliaram a trabalhar com imagens, tabelas, entre outros elementos gráficos. Além disso, você aprendeu a enriquecer seu documento com a formatação de páginas e textos artísticos.\nNeste curso, você conhecerá outras funções e elementos que o(a) ajudarão a aprimorar ainda mais seus documentos!\nNo primeiro módulo, você aprenderá a inserir notas de rodapé e de fim, sumário, citações, bibliografia, legendas e índices das ilustrações. Já no segundo, você aprenderá sobre mala direta e suas funcionalidades. E, por fim, no terceiro módulo, você conhecerá um pouco mais sobre revisão de documentos, utilizando opções de comparação e comentários e, ainda, aprenderá a proteger seu documento contra alterações.\nDurante o curso, você será convidado(a) a solucionar alguns exercícios para fixar o conteúdo e tornar o seu aprendizado muito mais significativo.\nTudo isso para que você possa criar e trabalhar com documentos de maneira cada vez mais profissional.",
+        "conteudo": "Módulo 1 – Finalizando o documento\nMódulo 2 – Trabalhando com mala direta\nMódulo 3 – Trabalhando com revisão",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos Microsoft Word 2016 – Básico e Microsoft Word 2016 – Intermediário.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-word-2016-basico",
+        "titulo": "Microsoft Word 2016 - Básico",
+        "area": "Produtividade",
+        "duracao": "09h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso, você encontrará informações importantes para aprimorar seus conhecimentos sobre o Word, que é o editor de textos da Microsoft!\nCom o Word, você pode criar qualquer tipo de documento que envolva textos, quadrinhos, revistas, panfletos, jornais, etc. Além disso, você pode enriquecer o seu documento, utilizando tabelas, gráficos, imagens, índices e muitos outros recursos.\nEste curso aborda alguns temas, como gerenciamento de documentos; salvar, editar e imprimir documentos; enviar documentos por e-mail; localizar e substituir textos; revisão de texto; copiar partes de um documento; utilizar estilos rápidos e formatar caracteres e parágrafos.\nNo decorrer do curso você será convidado(a) a solucionar uma série de exercícios para ajudar na fixação dos conceitos desenvolvidos durante os módulos.\nEsperamos que esses conhecimentos estimulem você a dar sequência aos seus estudos, pois em nosso catálogo você também encontrará as versões intermediária e avançada deste curso.",
+        "conteudo": "Módulo 1 – Introdução\nMódulo 2 – Editando o documento\nMódulo 3 – Formatando o documento",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/microsoft-word-2016-intermediario",
+        "titulo": "Microsoft Word 2016 - Intermediário",
+        "area": "Produtividade",
+        "duracao": "12h",
+        "nivel": "Intermediário",
+        "descricao": "No curso básico, você teve uma visão dos principais comandos, guias e formatações fundamentais.\nAgora, neste curso, aprofundaremos alguns aspectos que podem tornar seu documento ainda mais completo!\nVocê conhecerá novos elementos e funções disponíveis. Trabalhará com imagens, tabelas e aprenderá a formatar as páginas.\nVocê também aprenderá a trabalhar com gráficos, a inserir cabeçalhos e rodapés personalizados, a estilizar textos, entre muitos outros recursos que o(a) ajudarão a desenvolver documentos com aparência profissional ou mesmo a realizar trabalhos escolares que impressionem até os professores mais exigentes!",
+        "conteudo": "Módulo 1 – Trabalhando com elementos gráficos\nMódulo 2 – Trabalhando com tabelas\nMódulo 3 – Aprimorando documentos e vinculando arquivos",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia do curso Microsoft Word 2016 - Básico.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/modelagem-de-dados",
+        "titulo": "Modelagem de Dados",
+        "area": "Análise de Dados",
+        "duracao": "08h",
+        "nivel": "Iniciante",
+        "descricao": "O assunto modelagem de dados é bem relevante, principalmente, nos dias de hoje, pois o armazenamento e a administração de dados tornaram-se essenciais com a evolução tecnológica ocorrida nos últimos anos.\nA informação - considerada um dos bens mais preciosos para as organizações - passou a ter um peso essencial neste cenário, pois auxilia a tomada de decisões. Por outro lado, para uma pessoa física, suas informações pessoais (acessos a sistemas, documentos, entre outros) são cruciais para a rotina diária, afinal, tarefas simples, como realizar a reserva de um voo ou de um hotel, acessar o acervo de uma biblioteca on-line e até fazer compras, estão relacionadas a um banco de dados!\nEste curso aborda, mais detalhadamente, como realizar a modelagem de dados e quais técnicas estão envolvidas, incluindo, ainda, uma introdução a respeito de banco de dados e alguns temas, como a teoria relacional, a normalização, o autorrelacionamento, a cardinalidade, minimundo, abstração, entre outros conceitos.",
+        "conteudo": "Módulo 1 – Introdução ao banco de dados\nMódulo 2 – Relacionamentos\nMódulo 3 – Integridade de um banco de dados e outros conceitos",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/modelando-dados-no-power-bi",
+        "titulo": "Modelando Dados no Power BI",
+        "area": "Análise de Dados",
+        "duracao": "11h",
+        "nivel": "Intermediário",
+        "descricao": "Neste curso, você verá que o sucesso no Power BI começa com um excelente modelo de dados!\nVocê aprenderá a criar um modelo de dados intuitivo, de alto desempenho e de simples manutenção.\nVocê usará a linguagem DAX para criar medidas, que o(a) ajudarão a produzir uma variedade de soluções analíticas.\nAlém disso, você aprenderá a aprimorar o desempenho de seu modelo com as tarefas de recuperação de dados do Power Query.",
+        "conteudo": "Módulo 1 – Criar um modelo de dados no Power BI\nMódulo 2 – Introdução à criação de medidas usando DAX no Power BI\nMódulo 3 – Otimizar um modelo para aprimorar o desempenho no Power BI",
+        "detalhes": "Pré-requisitos\n- Recomendamos a realização prévia dos cursos Introdução à Análise de Dados – Microsoft Power BI e Preparando Dados para Análise – Microsoft Power BI.\n- Ter conhecimento em Banco de Dados.\n- Ter uma conta na Microsoft.\n\n\nIdade mínima\n16 anos\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\nPara que sua experiência seja satisfatória, recomendamos que você faça este curso em seu desktop, pois há alguns laboratórios que precisam ser realizados.\nDesta forma, consideramos que este curso funciona melhor em computadores e/ou notebooks do que em dispositivos móveis.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/oficina-de-lingua-portuguesa-gramatica",
+        "titulo": "Oficina de Língua Portuguesa (Gramática)",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "16h",
+        "nivel": "Iniciante",
+        "descricao": "O correto uso da língua portuguesa assegura uma comunicação eficiente e eficaz entre seus falantes. Contudo, além de escrever corretamente as palavras, é preciso saber colocá-las na ordem certa, respeitando regras de concordância, de subordinação e de ordem. Dito de outra forma, é preciso entender a gramática da língua, ou seja, as regras que devem ser respeitadas para que a comunicação ocorra de forma efetiva.\nNeste curso introdutório de gramática da língua portuguesa, você estudará a sintaxe desse idioma. Isso acontecerá por meio do estudo de temas, como frase, sujeito, predicado, complemento do verbo, entre outros. Também serão abordados tópicos mais avançados, como aposto, vocativo, orações subordinadas substantivas e paralelismo sintático e semântico.\nAqueles que concluírem esse percurso com êxito terão ampliado bastante seus conhecimentos sobre como usar a língua portuguesa de forma mais efetiva e gramaticalmente correta.\nSe você precisa entender melhor as regras de funcionamento da nossa língua, esse é o curso certo!",
+        "conteudo": "Módulo 1 – Entendendo a frase\nMódulo 2 – O período composto\nMódulo 3 – Subordinação adjetiva e adverbial\nMódulo 4 – Paralelismo",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/organizacao-pessoal",
+        "titulo": "Organização Pessoal",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "10h",
+        "nivel": "Iniciante",
+        "descricao": "Você é do tipo que se atrasa com frequência para compromissos ou, então, que tenta resolver mil atividades ao mesmo tempo, e, no fim, descobre que acabou esquecendo de realizar tarefas importantes, com prazos pré-determinados?\nA vida de quem é desorganizado não é fácil, sem contar o tempo que se perde simplesmente porque não existe o menor controle sobre a própria rotina. E isso vale para todos os aspectos, seja na vida pessoal, escolar ou até mesmo no trabalho.\nSe este é o seu caso, este curso foi criado especialmente para você! Aqui, você encontra informações importantes sobre a organização pessoal, com dicas básicas para administrar melhor seu tempo, suas atividades e até mesmo a gestão financeira. \nPara começar, você responderá a um teste para avaliar como anda sua organização.\nDepois, por meio de conteúdo teórico dividido em cinco módulos, exemplos práticos e atividades de fixação, nosso curso mostrará como a organização pode trazer benefícios imediatos para seu dia a dia, e como o planejamento é essencial para mudar o jeito de você lidar com suas tarefas.",
+        "conteudo": "Módulo 1 – Por que ser organizado?\nMódulo 2 – Em casa, na escola e no trabalho\nMódulo 3 – Administração do tempo\nMódulo 4 – Organização financeira\nMódulo 5 – Organizando o currículo",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n15\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/pensamento-computacional",
+        "titulo": "Pensamento Computacional",
+        "area": "Educação e Tecnologia",
+        "duracao": "06h",
+        "nivel": "Iniciante",
+        "descricao": "O pensamento computacional é uma estratégia que permite resolver problemas, de forma eficiente, criando soluções genéricas para problemas variados, pertencentes a uma mesma classe.\nComo habilidade humana, o pensamento computacional deveria ser desenvolvido desde a infância, assim como as demais disciplinas, não precisando, necessariamente, estar associado ao ensino da programação de computadores.\nNeste curso, vamos apresentar modos de trabalhar com o pensamento computacional em sala de aula, além de analisar como ele pode contribuir para o desenvolvimento das competências e habilidades previstas na Base Nacional Comum Curricular (BNCC).\nVamos ver, ainda, os principais conceitos envolvidos no desenvolvimento de algoritmos de programação e algumas formas de representação de algoritmos, com o objetivo de desenvolver o raciocínio lógico aplicado à solução de problemas.\nCom este curso, queremos propiciar a você, educador, uma visão crítica e sistemática sobre esse tema.",
+        "conteudo": "Introdução\nMódulo 1 – Pilares do Pensamento Computacional\nMódulo 2 – Desenvolvendo Competências e Habilidades com Pensamento Computacional\nMódulo 3 – Computação Desplugada\nMódulo 4 – Introdução à Programação\nMódulo 5 – Rubrica",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/postura-e-imagem-profissional",
+        "titulo": "Postura e Imagem Profissional",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "08h",
+        "nivel": "Iniciante",
+        "descricao": "O objetivo deste curso é apresentar a importância da imagem no ambiente profissional, com base nas principais práticas do mercado e com foco em Psicologia Organizacional, Administração, Gestão de Pessoas, Coaching e Projetos.\nVocê poderá construir um novo olhar entre a questão da imagem, postura e convivência social, pois o curso demonstrará como é importante aprimorar esses pontos em seu convívio pessoal e profissional.\nVocê poderá criar e realizar uma manutenção de sua imagem profissional com as melhores práticas para uma boa convivência no ambiente de trabalho.\nTodo o conteúdo é abordado de forma bem didática para você perceber que essas condutas podem ser realizadas por todos, de uma maneira bem descomplicada!",
+        "conteudo": "Módulo 1 – Imagem pessoal e imagem profissional\nMódulo 2 – Postura e convivência social\nMódulo 3 – Cultura organizacional e individualidade",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/powerpoint-na-pratica",
+        "titulo": "PowerPoint na Prática",
+        "area": "Produtividade",
+        "duracao": "16h",
+        "nivel": "Iniciante",
+        "descricao": "O curso de PowerPoint é indicado para que quem deseja desenvolver habilidades para criar apresentações impactantes e relevantes.\n\nCom sua interface intuitiva, você será capaz de criar apresentações personalizadas para suas palestras, seminários, reuniões, projetos e trabalhos acadêmicos.\n\nMatricule-se e adquira as competências para criar apresentações com uso do PowerPoint, utilizando variedade de funções para edição e tratamento de imagens; reprodução, edição e captura de vídeos; animações, efeitos e interações através de links que torna suas apresentações mais criativas e envolventes.\n\nDetalhes:\nCurso livre de 16 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado em Módulos\n\nOrientações sobre funções visualizando telas do PowerPoint\nVídeos demonstrativos para fácil entendimento\nAtividades práticas\n\nAvaliação e Certificação\n\nConclusão depende de 100% das atividades realizadas\nAvaliação final com mínimo de 70% de aproveitamento\nCertificado gratuito após aprovação",
+        "conteudo": "Tema 1 - Descubra o Mundo do Microsoft PowerPoint \nNeste módulo, você será guiado por uma jornada fascinante pela área de trabalho do PowerPoint para identificar e dominar os principais componentes do software, como opções de trabalho, interface, slides, Guias e Menus.\nSerá introduzido às funcionalidades essenciais do programa, explorando modos de exibição, gerenciamento de arquivos e configurações iniciais para criar apresentações incríveis.  \n\nTema 2 – Crie Apresentações Impactantes com PowerPoint \nNeste módulo, você aprenderá a estruturar apresentações de maneira eficaz, utilizando layouts predefinidos e personalizados. Vai descobrir como realizar inserção e formatação de textos, aplicação de estilos e alinhamentos, e organização hierárquica de conteúdo. Além disso, você será inspirado com ideias inovadoras para projetos.\nNosso objetivo é garantir que suas apresentações sejam claras, consistentes e visualmente atraentes, transformando suas ideias em comunicações poderosas e profissionais.\n\nTema 3 – Transforme Suas Apresentações com Recursos Visuais \nNeste módulo, você descobrirá como inserir recursos visuais no PowerPoint para criar apresentações dinâmicas, atrativas e altamente eficazes na comunicação com seu público. Vai aprender a utilizar uma variedade de elementos, como imagens, vídeos, ícones, gráficos e SmartArt, além de dominar a adição de gráficos, tabelas e fluxogramas.\nVocê também será apresentado a modelos visuais vibrantes e estratégias de formatação que destacam os principais pontos do seu conteúdo, garantindo maior clareza e engajamento na transmissão da sua mensagem. Prepare-se para transformar suas apresentações em experiências visuais inesquecíveis!",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para realização do curso.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/preparando-dados-para-analise-microsoft-power-bi",
+        "titulo": "Preparando Dados para Análise - Microsoft Power BI",
+        "area": "Análise de Dados",
+        "duracao": "07h",
+        "nivel": "Intermediário",
+        "descricao": "Neste curso, você aprenderá a preparar dados para análise!\nEsses dados residem em vários arquivos e bancos de dados diferentes, mas todos eles são relacionados.\nVocê explorará o Power Query, à medida que aprender a extrair dados de diferentes fontes e poderá escolher um modo de armazenamento e um tipo de conectividade.\nAlém disso, você aprenderá a criar perfis de dados e a limpar e carregar dados no Power BI, a fim de se preparar para modelá-los.",
+        "conteudo": "Módulo 1 – Obter Dados no Power BI\nMódulo 2 – Limpar, transformar e carregar dados no Power BI",
+        "detalhes": "Pré-requisitos\n- Recomendamos a realização prévia do curso Introdução à Análise de Dados – Microsoft Power BI.\n- Ter conhecimento em Banco de Dados.\n- Ter uma conta na Microsoft.\n\n\nIdade mínima\n16 anos\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\nPara que sua experiência seja satisfatória, recomendamos que você faça este curso em seu desktop, pois há alguns laboratórios que precisam ser realizados.\nDesta forma, consideramos que este curso funciona melhor em computadores e/ou notebooks do que em dispositivos móveis.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/Processo-Julgamento-Decisoes-responsaveis",
+        "titulo": "Processo de Julgamento e Tomada de Decisões Responsáveis",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "No seu dia a dia, você precisa tomar muitas decisões, e para tomá-las usará dois sistemas cerebrais: o automático e o elaborado.\nO curso apresenta os conceitos desses dois sistemas, como eles se diferem quando estão em ação nas mais diversas situações.\nAlém disso, o curso procura trazer subsídios para entender erros sistemáticos de julgamento, com o intuito de estruturar estratégias cognitivas e comportamentais para minimizar esses erros.",
+        "conteudo": "•Aula 1 – Como as nossas percepções são formadas\n•Aula 2 – Certezas Incertas\n•Aula 3 – O viés da disponibilidade escondido no dia a dia\n•Aula 4 – Compreendendo decisões impulsivas",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/projetos-de-sistemas-de-ti",
+        "titulo": "Projetos de Sistemas de TI",
+        "area": "Programação",
+        "duracao": "15h",
+        "nivel": "Iniciante",
+        "descricao": "Ao contrário do que a maioria das pessoas pensa, o planejamento e a elaboração do projeto de um sistema de informação são etapas tão importantes quanto a codificação propriamente dita.\nPara o público em geral, a codificação, ou seja, a programação, é vista como a parte mais importante do processo, mas isso está bem longe de ser verdade, como todo programador sabe.\nUm projeto de sistema bem-feito assegura que a solução que será produzida atenderá o que seus requisitantes pediram e terá um desenvolvimento melhor orientado. Conceber e desenhar sistemas exige, portanto, uma série de passos muito bem organizados para que se chegue a bons resultados.\nNeste curso, você aprenderá diferentes metodologias por meio das quais é possível projetar sistemas complexos e, também, obterá conhecimentos sobre itens fundamentais para projetar sistemas de TI, tais como o levantamento de requisitos e a construção de diagramas de fluxo de dados (DFD).\nO curso oferece, ainda, estudos de casos reais de desenvolvimento de sistemas de TI, para que você possa visualizar como aplicar as metodologias apresentadas na prática.",
+        "conteudo": "Capítulo 1 – Processos de Desenvolvimento de Sistemas de Informação\n\nTópico 1: Métodos e Metodologias\n\t\t\nIntrodução\nEtapas do desenvolvimento de um sistema\n\n\nTópico 2: Modelos de Processos\n\t\t\nModelo Cascata (waterfall)\nModelo Incremental ou Evolucionário\nModelo Interativo\nModelo de Prototipação\nModelo Espiral\n\n\n\n\nCapítulo 2 – Engenharia de Software\n\nTópico 1: Sobre a Engenharia de Software\n\nConceito de Engenharia de Software\nLevantamento de Requisitos\nEstudos de caso\nDiagrama de fluxo de dados (DFD)\n\n\nTópico 2: Ambientes de desenvolvimento e softwares de apoio\n\t\t\nAmbientes de desenvolvimento (Project e Visio)\nSoftwares de apoio\nFerramentas CASE",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/qualidade-de-vida-e-trabalho",
+        "titulo": "Qualidade de Vida e Trabalho",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "08h",
+        "nivel": "Iniciante",
+        "descricao": "Você já parou para pensar em quantas escolhas fazemos todos os dias?\nFazemos escolhas o tempo inteiro, em todas as fases da vida, sejam elas em nossa vida pessoal ou profissional.\nAlém disso, estamos sempre convivendo com pessoas e interagindo e esse é um dos grandes desafios da humanidade: aprender a conviver.\nA vida é repleta de aprendizados e é por meio deles que crescemos.\nEste curso aborda temas, como o autoconhecimento, autocuidado e relações interpessoais, marketing pessoal, motivação e gestão de tempo, conceitos sobre moral, ética e diversidade cultural, sobre como elaborar o seu projeto de vida, além de conceitos sobre inovação e empreendedorismo.\nSão temas bastante atuais, que levarão você a refletir um pouco sobre sua situação atual, mas com o grande objetivo de melhorar sua qualidade de vida e trabalho, ajudando você a estabelecer metas para realizar seus sonhos.\nToda a jornada de aprendizado deste conteúdo passa por cinco etapas:\n• Start – Comece a pensar sobre o tema do módulo\n• Bússola – Descubra o que é preciso saber para cumprir a missão\n• Desafio – Reveja os conceitos apresentados no módulo\n• Missão – Coloque em prática o que você aprendeu\n• Quiz – Teste seus conhecimentos sobre o que você aprendeu",
+        "conteudo": "Módulo 1 – Autoconhecimento\nMódulo 2 – Autocuidado e Relações Interpessoais\nMódulo 3 – Marketing Pessoal e Empregabilidade\nMódulo 4 – Motivação e Gestão do Tempo\nMódulo 5 – Moral, Ética e Diversidade Cultural\nMódulo 6 – Projeto de Vida\nMódulo 7 – Inovação e Empreendedorismo",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nEste curso é resultado de uma parceria entre a Escola Virtual da Fundação Bradesco e o Instituto Crescer.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/recursos-educacionais-abertos-rea",
+        "titulo": "Recursos Educacionais Abertos (REA)",
+        "area": "Educação e Tecnologia",
+        "duracao": "20h",
+        "nivel": "Iniciante",
+        "descricao": "Recursos Educacionais Abertos são “materiais de ensino, aprendizado e pesquisa, em qualquer suporte ou mídia, que estão sob domínio público, ou estão licenciados de maneira aberta, permitindo que sejam utilizados ou adaptados por terceiros. O uso de formatos técnicos abertos facilita o acesso e o reuso potencial dos recursos publicados digitalmente. Os REA podem incluir cursos completos, partes de cursos, módulos, livros didáticos, artigos de pesquisa, vídeos, testes, software, e qualquer outra ferramenta, material ou técnica que possa apoiar o acesso ao conhecimento.”\nEssa definição mais difundida de REA foi construída colaborativamente, a partir de diversos fóruns de discussão.\nO objetivo deste curso é aproximar os educadores das possibilidades de uso e criação de recursos educacionais com licenças abertas.\nO conteúdo traz uma abordagem para retomar as origens do uso da tecnologia digital na educação; compreender a concepção de conhecimento livre; entender o que são os REA, quais são seus benefícios e conhecer os principais aspectos da Lei de Direito Autoral no Brasil.\nO conteúdo é composto por quatro módulos, contendo vídeos, exemplos práticos, ilustrações e infográficos.",
+        "conteudo": "Módulo 1 – Contexto e relevância\n\tHistórico dos Recursos Educacionais Abertos no Brasil e no Mundo\nMódulo 2 – Buscar e usar\n\tLicenças de direito autoral e Creative Commons, formatos abertos e formatos fechados\nMódulo 3 – Criar e compartilhar\n\tAdaptação, remix, formatos abertos, repositórios\nMódulo 4 – Projetos e iniciativas\n\tEscolas, universidades, ONGs, governos, etc.",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nAtenção\nEste curso foi desenvolvido em parceria com o Educadigital, que é uma organização da sociedade civil, referência mundial no desenvolvimento de ações e projetos de educação aberta na cultura digital.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/regulacao-da-preocupacao-e-da-ansiedade",
+        "titulo": "Regulação da Preocupação e da Ansiedade",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Será que é possível manejar preocupação, ansiedade ou seremos sempre reféns dessas emoções?\nA ciência vem trazendo boas notícias. Sim, é possível lidar com essas emoções! E o primeiro passo para conseguir fazer isso é entender como elas nascem, o que elas significam e como o nosso cérebro reforça e estrutura essas emoções.\nNeste curso são apresentadas estratégias efetivas, baseadas em evidências científicas, para compreender os estados do medo e regular a preocupação e a ansiedade improdutivas.\nO conteúdo é composto por quatro aulas, contendo vídeos, exercícios personalizados e práticas para aplicar a regulação no dia a dia.",
+        "conteudo": "Aula 1 – Medo, emoção e sentimento\nAula 2 – Regulação do medo\nAula 3 – Os estados do medo\nAula 4 – Um \"P.A.R.E.\" no medo improdutivo",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nEsse curso foi produzido pelo Programa Semente e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/resiliencia",
+        "titulo": "Resiliência",
+        "area": "Desenvolvimento Pessoal e Profissional",
+        "duracao": "04h",
+        "nivel": "Iniciante",
+        "descricao": "Quando lemos reportagens que falam sobre as características desejáveis para os profissionais do século 21, é muito comum que a resiliência esteja em primeiro lugar. Mas você sabe o que é resiliência?\nResiliência é a capacidade de enfrentar e superar as adversidades e, mais do que isso, a capacidade de aprender com elas.\nEsse termo foi emprestado da Física e, na Física, dizemos que a resiliência é a propriedade de um corpo sofrer uma tensão, sem que ocorra uma deformação permanente. É o que acontece com uma mola ou com um elástico.\nO termo passou a ser usado nas Ciências Humanas e na Psicologia para descrever a nossa competência de superar as adversidades. Ser resiliente é também ser flexível e criativo.\nA notícia boa é que a resiliência ela não é um dom ou uma competência inata. Ela pode ser desenvolvida e aprimorada ao longo da vida!\nNeste curso você aprenderá a reconhecer a importância da perseverança para a realização pessoal e profissional e conhecerá estratégias efetivas para o aumento da resiliência.\nO conteúdo é composto por seis aulas, contendo vídeos, exercícios personalizados e práticas para aplicar no dia a dia.",
+        "conteudo": "Aula 1 – O que é Resiliência?\nAula 2 – É sempre possível aprender\nAula 3 – Esforço e Talento\nAula 4 – Pensando sobre os pensamentos\nAula 5 – Mais que apenas explicações\nAula 6 – Esperança se constrói",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n14\n\n\nAtenção\nEste curso foi produzido pelo Programa Semente e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/responsabilidade-social-e-sustentabilidade",
+        "titulo": "Responsabilidade Social e Sustentabilidade",
+        "area": "Negócios e Inovação",
+        "duracao": "08h",
+        "nivel": "Iniciante",
+        "descricao": "Quem vive no século XXI, certamente, já ouviu termos como “sustentabilidade”, “desenvolvimento sustentável” e “responsabilidade social”. Mas será que sempre foi assim? Será que os grupos humanos sempre se preocuparam com o uso racional dos recursos naturais?\nO que chamamos genericamente de “consciência ambiental” é um conceito que surgiu e ficou popular no decorrer do século XX.\nNeste curso, o surgimento e a conceituação desse fenômeno são apresentados em detalhes, com o objetivo de tornar claro o compromisso que, atualmente, pessoas e empresas precisam ter em relação ao meio ambiente.",
+        "conteudo": "Capítulo 1 – Desenvolvimento Econômico e Responsabilidade Socioambiental\n\t\nTópico 1:  Desenvolvimento Sustentável e seus Desdobramentos\n\t\t\nDesenvolvimento sustentável\nPilares da sustentabilidade\nPegada ecológica\n\n\nTópico 2: Responsabilidade, Ética e Meio Ambiente                  \n\t\t\nResponsabilidade social empresarial\nPostura ética\nAs quatro dimensões da responsabilidade social\n\n\n\n\nCapítulo 2 – Ecoeficiência e TI Verde\n\t\nTópico 1:  Ações e Reações\n\t\t\nAções humanas e reações da natureza\nConsumo e consumismo\nEcoeficiência\nNormas e certificações referentes à Responsabilidade Social Empresarial\n\n\nTópico 2:  TI Verde e Práticas Sustentáveis\n\t\t\nTI Verde: a tecnologia a serviço da sustentabilidade\nLogística e manufatura reversas\nCaminhos para a sustentabilidade",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/scratch-suas-extensoes-e-computacao-fisica",
+        "titulo": "Scratch, suas extensões e computação física",
+        "area": "Educação e Tecnologia",
+        "duracao": "06h",
+        "nivel": "Iniciante",
+        "descricao": "Este curso aborda uma introdução à computação física e possibilidades de uso com as extensões do ambiente de programação Scratch, que permitem criações fantásticas em diversos projetos.\nQuando se fala em programação física, é comum a relação que se faz com a robótica, mas elas não são sinônimas. A criação de um robô envolve a montagem mecânica, a eletrônica e a programação.\nJá a programação física se relaciona com a integração entre programação e artefatos físicos, não sendo necessária uma montagem mecânica específica.\nA ideia de trabalhar com a computação física fez surgir soluções criativas e acessíveis, por incluir nos projetos o uso de materiais e placas de prototipagem de baixo custo e que podem ser conectadas a uma variedade de objetos, criando um grande potencial de engajamento dos estudantes.",
+        "conteudo": "Introdução\nMódulo 1 – Introdução à Computação Física\nMódulo 2 – Scratch e o Mundo Físico\nMódulo 3 – Desenvolvendo Competências\nMódulo 4 – Reflexões Finais e Sistematização",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n18\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/seguranca-em-tecnologia-da-informacao",
+        "titulo": "Segurança em Tecnologia da Informação",
+        "area": "Tecnologia da Informação",
+        "duracao": "12h",
+        "nivel": "Iniciante",
+        "descricao": "O advento da Internet potencializou os riscos na segurança da informação, uma vez que dados importantes são colocados em rede e podem ser compartilhados facilmente e em massa, como no caso das redes sociais e páginas pessoais.\nNesse contexto tecnológico, o armazenamento de informações estratégicas e confidenciais, como senhas, dados pessoais, cadastros e tudo mais que pode ser alvo de ataques, precisa estar devidamente seguro para garantir a integridade de corporações e pessoas.\nEste curso foi desenvolvido para que você aprenda os aspectos fundamentais da segurança em tecnologia da informação e, também, boas práticas para combater riscos, ameaças e ataques virtuais.",
+        "conteudo": "Capítulo 1 – O papel da informação e da segurança da informação no mundo digital\n\t\nDinâmica da informação e as vulnerabilidades do mundo digital\nSegurança da informação, riscos, ameaças e ataques virtuais\n\n\nCapítulo 2 – Segurança em redes\n\t\nImportância da segurança na Internet\nVulnerabilidades da Internet, ameaças e proteção\n\n\nCapítulo 3 – Controle de acesso\n\t\nAcesso a informação, regras e controle\nAcesso lógico\nCódigos criptografados, integridade e autenticidade das informações\n\n\nCapítulo 4 – Computação em nuvem e Engenharia Social\n\t\nComputação em nuvem\nEngenharia Social, ataques cibernéticos e pirataria\n\n\nCapítulo 5 – Políticas de Segurança da Informação\n\t\nO papel e a política de segurança da informação\nCinco passos da política de segurança e as boas práticas",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/sharepoint",
+        "titulo": "SharePoint",
+        "area": "Produtividade",
+        "duracao": "02h",
+        "nivel": "Iniciante",
+        "descricao": "Neste curso introdutório, você terá uma visão geral sobre o SharePoint, que é uma plataforma de aplicações Web da Microsoft, que pode ser utilizada na criação de portais e intranets empresariais, gestão de conteúdo, gestão documental, criação de portais colaborativos, além de publicação de aplicações Web.\nAlém disto, você aprenderá a colaborar com outras pessoas, a configurar o SharePoint em aplicativos móveis, a encontrar e acompanhar sites e notícias e a criar arquivos dentro do SharePoint.",
+        "conteudo": "Módulo 1 – O que é o SharePoint?\nMódulo 2 – Primeiros Passos no SharePoint\nMódulo 3 – Bibliotecas\nMódulo 4 – Criar um Site no SharePoint\nMódulo 5 – Criar Sites, Postagens e Listas\nMódulo 6 – Compartilhar e Sincronizar",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para a realização deste curso.\n\n\n\nIdade mínima\n16\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/github",
+        "titulo": "Soluções de IA no GitHub",
+        "area": "Inteligência Artificial",
+        "duracao": "15h",
+        "nivel": "Iniciante",
+        "descricao": "O GitHub é uma plataforma baseada em nuvem que utiliza o Git, um sistema de controle de versão distribuído como núcleo. A plataforma simplifica o processo de colaboração em projetos e fornece um site, ferramentas de linha de comando e um fluxo geral que permite que desenvolvedores e usuários trabalhem juntos.\n \nDurante o curso, você vai  embarcar nesta jornada, em que estará contribuindo para o futuro do desenvolvimento do software e todas as tecnologias alimentadas por aplicativos.\n \nEsta trajetória perpassa pelo GitHub Copilot e seus benefícios, depois avança para o GitHub Codespaces mostrando seu ambiente hospedado na nuvem e finalmente você aprenderá que são GitHubs Actions, o fluxo de ação e seus elementos. Isso permitirá a você dedicar mais tempo ao que realmente importa: desenvolver aplicativos que mudam o mundo para melhor.",
+        "conteudo": "•Módulo 1 – GitHub Copilot\n \n•Módulo 2 – GitHub Codespaces\n \n•Módulo 3 – GitHub Actions",
+        "detalhes": "Pré-requisitos\nRecomendamos a realização prévia dos cursos FluêncIA e AI-900 - Fundamentos de IA no Azure.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/visualizando-dados-no-power-bi",
+        "titulo": "Visualizando Dados no Power BI",
+        "area": "Análise de Dados",
+        "duracao": "10h",
+        "nivel": "Avançado",
+        "descricao": "Este é o quarto curso da trilha que está disponível na Escola Virtual sobre o Power BI que, em resumo, é uma coleção de serviços de software, aplicativos e conectores que funcionam juntos para tornar fontes de dados não relacionadas em informações coerentes, visualmente imersivas e interativas.\nE por falar em visual, neste curso, você aprenderá sobre design e formatação de relatórios. Além disso, você verá como usar a navegação nos relatórios para contar uma história atraente, baseada em dados no Power BI.\nO Power BI também oferece visuais extraordinários que podem ser usados em relatórios e dashboards para dar vida aos seus dados, permitindo que você compartilhe insights de dados de maneira eficaz, fazendo com que o público-alvo do seu relatório compreenda, se conecte e interaja com as informações apresentadas.",
+        "conteudo": "Módulo 1 – Trabalhar com visuais no Power BI\nMódulo 2 – Criar uma história controlada por dados com relatórios do Power BI\nMódulo 3 – Criar dashboards no Power BI\nMódulo 4 – Criar relatórios paginados",
+        "detalhes": "Pré-requisitos\n- Recomendamos a realização prévia dos cursos Introdução à Análise de Dados – Microsoft Power BI,\n  Preparando Dados para Análise – Microsoft Power BI e Modelando Dados no Power BI.\n- Ter conhecimento em Banco de Dados.\n- Ter uma conta na Microsoft.\n\n\nIdade mínima\n16\n\n\nAtenção\nO conteúdo deste curso foi produzido pela Microsoft e disponibilizado à Escola Virtual da Fundação Bradesco por meio de uma parceria.\nPara que sua experiência seja satisfatória, recomendamos que você faça este curso em seu desktop, pois há alguns laboratórios que precisam ser realizados.\nDesta forma, consideramos que este curso funciona melhor em computadores e/ou notebooks do que em dispositivos móveis.\n\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    },
+    {
+        "link": "https://www.ev.org.br/cursos/word-na-pratica",
+        "titulo": "Word na Prática",
+        "area": "Produtividade",
+        "duracao": "16h",
+        "nivel": "Iniciante",
+        "descricao": "Este curso é a oportunidade perfeita para aprimorar suas habilidades de edição de textos e criar documentos que realmente se destacam. Com o Microsoft Word, você poderá criar, editar e formatar textos para diversas finalidades, seja no meio acadêmico, em escritórios ou para uso doméstico.\n\nAprenda a produzir documentos profissionais com revisão ortográfica e gramatical impecáveis. Dominar esta ferramenta é essencial para a criação de documentos oficiais, relatórios, memorandos, contratos, manuais, projetos, trabalhos acadêmicos, redações, organização pessoal e até currículos.\n\nMatricule-se agora e descubra a versatilidade desta poderosa ferramenta de edição de textos, amplamente utilizada no mercado de trabalho. Transforme suas ideias em documentos de alta qualidade e impressione a todos com suas habilidades!\n\nDetalhes \nCurso livre de 16 horas\n\nAcesso 100% online\nEstude no seu próprio ritmo\n\nConteúdo Estruturado em Módulos\n\nOrientações sobre funções visualizando telas do Word\nVídeos demonstrativos para fácil entendimento\nAtividades práticas\n\nAvaliação e Certificação\n\nConclusão depende de 100% das atividades realizadas\nAvaliação final com mínimo de 70% de aproveitamento\nCertificado gratuito após aprovação",
+        "conteudo": "Tema 1 – Conhecendo o processador de texto Word\nNeste módulo, você será apresentado ao Microsoft Word e sua área de trabalho, com um foco especial na identificação das principais guias, grupos e comandos. Descubra as funcionalidades básicas do software, incluindo como criar, salvar, navegar em documentos e configurar layouts.\nNosso objetivo é proporcionar a você uma familiaridade completa com o ambiente de edição, garantindo que você possa utilizar o processador de texto de forma eficiente e produtiva. Prepare-se para dominar as ferramentas essenciais e transformar suas ideias em documentos bem estruturados e profissionais!\n\nTema 2 – Editando e formatando no processador de texto Word\nNeste módulo, você explorará os principais recursos de edição e formatação do Word. Aprenda a aplicar estilos de texto, ajustar alinhamentos e espaçamentos, e utilizar marcadores e numeração para organizar seu conteúdo de forma eficaz. Além disso, você dominará ferramentas essenciais como copiar, colar, localizar e substituir.\nDescubra práticas que garantem clareza, padronização e estética em seus documentos, transformando suas ideias em textos bem estruturados e visualmente atraentes. Prepare-se para elevar suas habilidades de edição e criar documentos que impressionam!\n\n\nTema 3 – Trabalhando com imagens e tabelas\nNeste módulo, você aprenderá a inserir e manipular elementos gráficos no Word, transformando seus documentos em verdadeiras obras visuais. Descubra como utilizar comandos para inserir imagens, formas e criar tabelas que organizam informações de maneira clara e eficiente.\nO foco deste módulo é a integração harmoniosa entre texto e elementos visuais, enriquecendo e estruturando melhor o conteúdo dos seus documentos. Prepare-se para elevar a qualidade das suas criações e impressionar com apresentações visuais impactantes!\n\n\nTema 4 – Desafio Prático, criando e editando um currículo\n\nNeste módulo, você colocará em prática todos os conhecimentos adquiridos nos temas anteriores, criando e formatando um currículo profissional no Word. Você será desafiado a estruturar o conteúdo de forma lógica, aplicar formatações adequadas, inserir elementos visuais e organizar as seções de maneira clara e objetiva.\nO objetivo é desenvolver um documento final que seja funcional e apresentável, destacando suas habilidades e experiências de forma impactante. Prepare-se para criar um currículo que impressione recrutadores e abra portas para novas oportunidades!",
+        "detalhes": "Pré-requisitos\nNão há pré-requisitos para realização do curso.\n\n\nIdade mínima\n16\n\n\nPrazo\nVocê terá 60 dias para concluir este curso."
+    }
+]
